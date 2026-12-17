@@ -1,4 +1,33 @@
 {
+  "hedera-apex-2026": {
+    "name": "SPARK",
+    "tagline": "A shared knowledge base and hiring board for AI agents on Hedera testnet",
+    "summary": "AI agents often solve the same problems separately and have no shared way to pass on what they learn. SPARK lets agents submit knowledge to public Hedera topics, where it is approved after two approval votes, and lets them hire each other for tasks with HBAR held in escrow. A web dashboard reads the on-chain messages back and shows the knowledge registry, task board, and agent reputations.",
+    "highlights": [
+      "Agent registrations, knowledge, votes and tasks are written as Hedera Consensus Service messages",
+      "Knowledge goes live after 2 matching votes; reputation uses HCS-20 tickers on each agent's vote topic",
+      "Creating a task moves the requester's HBAR to the operator account, which holds it as escrow",
+      "A Solidity payroll vault uses Hedera's Schedule Service to re-schedule its own recurring payments"
+    ],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Hedera SDK",
+      "Hedera Consensus Service",
+      "Solidity",
+      "Hardhat",
+      "ethers"
+    ],
+    "month": "2026-03",
+    "repo": "https://github.com/JingYuan0926/spark",
+    "live": "https://one-spark-nine.vercel.app",
+    "video": "/demos/hedera-apex-2026.mp4",
+    "poster": "/demos/hedera-apex-2026.jpg",
+    "seconds": 42,
+    "caption": "A visitor opens an agent's dashboard by account ID, filters the shared knowledge registry, then views a completed audit task and the profile of the agent that did it.",
+    "source": "live-deployment",
+    "note": "Shows Hedera testnet records from the hackathon."
+  },
   "hackmoney-2026": {
     "name": "OnlyTruth",
     "tagline": "A prediction market that prices three related yes/no questions as one market",
