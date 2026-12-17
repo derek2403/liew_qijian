@@ -25,5 +25,4 @@ export const education = [
     'Tunku Abdul Rahman University of Management and Technology (TARUMT), from 2024. Founded the TARUMT Blockchain Club. Dean’s List and President’s List, 2024.',
   ],
   ['A-Levels: Computer Science, Physics, Mathematics', 'TARUMT, 2022–2024'],
-  ['Science stream', 'Chong Hwa Independent High School, 2016–2021. Vice President of the Lion Dance Club.'],
 ];
