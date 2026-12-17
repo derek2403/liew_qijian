@@ -20,7 +20,7 @@ export const before = [['Guild Lead, Superteam Malaysia'], ['Intern, ALPHV Techn
 export const education = [
   [
     'Tunku Abdul Rahman University of Management and Technology',
-    'Bachelor of Data Science, June 2023 to May 2026',
+    'Bachelor of Data Science, June 2023 to May 2026 (First Class Honours)',
     'Founder, TARUMT Blockchain Club',
     'MDEC Most Outstanding Student 2025',
   ],
