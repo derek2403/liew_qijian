@@ -1,4 +1,33 @@
 {
+  "imaginehack-2025": {
+    "name": "Tea Time",
+    "tagline": "Malaysian news site that scores article bias and summarises reader comments with AI",
+    "summary": "Accurate news can still mislead when readers miss the context. Tea Time is a news site where GPT-4o-mini scores an article's bias out of 10, sets out political, cultural, economic and social perspectives, and summarises the sentiment of reader comments. A Chrome extension runs the same bias check on articles from other news sites.",
+    "highlights": [
+      "Bias check returns a score out of 10, several perspectives and a guide to interpreting the article",
+      "Comment analysis filters out gibberish, then returns a 0-100 sentiment score and key points",
+      "Chrome extension (Manifest V3) extracts an article's text from its URL with jsdom and analyses it",
+      "Sign-up reads a Malaysian identity card image with Gemini 1.5 Flash to extract the user's details"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "OpenAI API",
+      "Google Gemini API",
+      "MongoDB",
+      "Chrome Extension",
+      "Stripe"
+    ],
+    "month": "2025-06",
+    "repo": "https://github.com/derek2403/tt",
+    "live": "https://tt-khaki.vercel.app",
+    "video": "/demos/imaginehack-2025.mp4",
+    "poster": "/demos/imaginehack-2025.jpg",
+    "seconds": 36,
+    "caption": "A reader opens a palm oil story, views its bias report and comment summary, then runs the Chrome extension on an article from The Star.",
+    "source": "existing-footage",
+    "note": "The AI features are currently offline on the live site."
+  },
   "buidl-asia-seoul-2025": {
     "name": "Cure Me Baby",
     "tagline": "An AI therapy companion in a 3D room, with chat that draws on your own documents",
