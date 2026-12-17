@@ -28,6 +28,34 @@
     "source": "local-run",
     "note": "Replays an audit from the hackathon, read from Hedera testnet."
   },
+  "monad-blitz-nyc-2026": {
+    "name": "Monad Arcade",
+    "tagline": "A browser game arcade on Monad testnet with two-player games you can bet on",
+    "summary": "Monad Arcade is a console-style game portal with two playable two-player games. In Bark Battle, players bark into their microphones and each bark above a volume threshold scores a point; in What's 67?, the camera tracks a hand seesaw motion. Players join by room code and can stake testnet MON in an escrow contract, and the game server tells the contract who won so it pays out the pot.",
+    "highlights": [
+      "Custom Node server keeps room state, the 10-second timer and scores in sync over WebSockets",
+      "Bark detection runs in the browser with the Web Audio API and sends a score on each loud bark",
+      "What's 67? tracks both hands in the browser with MediaPipe's hand landmark model",
+      "SixSevenVault.sol holds both stakes and pays the winner, or refunds both players on a tie"
+    ],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "WebSockets (ws)",
+      "Solidity",
+      "wagmi and viem",
+      "MediaPipe",
+      "Web Audio API"
+    ],
+    "month": "2026-06",
+    "repo": "https://github.com/derek2403/monadnyc",
+    "video": "/demos/monad-blitz-nyc-2026.mp4",
+    "poster": "/demos/monad-blitz-nyc-2026.jpg",
+    "seconds": 26,
+    "caption": "A visitor browses the arcade, joins a Bark Battle room by code, and wins a 10-second barking match between two cartoon dogs.",
+    "source": "local-run",
+    "note": "Both players are automated, and the match is unstaked."
+  },
   "hedera-apex-2026": {
     "name": "SPARK",
     "tagline": "A shared knowledge base and hiring board for AI agents on Hedera testnet",
