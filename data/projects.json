@@ -1,4 +1,32 @@
 {
+  "iota-malaysia-2025": {
+    "name": "Cap Attendance",
+    "tagline": "Face-verified class attendance with records and token rewards on IOTA testnet",
+    "summary": "Students can sign in for classmates by sharing a QR code or passcode, which makes attendance records unreliable. Cap Attendance checks a student's face in the browser against the profile they registered, then writes the attendance record to IOTA testnet as a locked notarization and mints an attendance token. In this prototype the token goes to the project's admin account, not the student's wallet. Move contracts define the token, member roles and NFT badges based on token balance.",
+    "highlights": [
+      "Runs face-api.js in the browser to extract a face descriptor, 68 landmarks, and age and gender estimates",
+      "Match score weights face descriptor 40%, geometry 25%, biometric ratios 20%, landmarks 10% and age 5%",
+      "Writes each attendance record as a locked notarization using the @iota/notarization SDK on testnet",
+      "Move badge contract sets bronze, silver and gold tiers at 50, 100 and 150 tokens"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "face-api.js",
+      "IOTA SDK",
+      "IOTA Notarization",
+      "Move",
+      "Tailwind CSS"
+    ],
+    "month": "2025-07",
+    "repo": "https://github.com/derek2403/iota-hackathon",
+    "video": "/demos/iota-malaysia-2025.mp4",
+    "poster": "/demos/iota-malaysia-2025.jpg",
+    "seconds": 21,
+    "caption": "The registration form is partly filled in, then the face scanner accepts a matching face and rejects a different person.",
+    "source": "local-run",
+    "note": "Both faces are AI-generated portraits, not real people."
+  },
   "imaginehack-2025": {
     "name": "Tea Time",
     "tagline": "Malaysian news site that scores article bias and summarises reader comments with AI",
