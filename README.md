@@ -8,6 +8,18 @@ npm run dev     # http://localhost:3000
 npm run build
 ```
 
+## Deploying
+
+The site runs at https://derek2403.win as a Docker Compose project behind Traefik and a Cloudflare Tunnel. It stores nothing, so there is nothing to back up: this repository is the whole site. To update it, on the server:
+
+```bash
+cd /srv/projects/portfolio
+git pull
+docker compose up -d --build
+```
+
+To roll back, `git checkout <commit>` and run the last command again. `.env` holds only `APP_DOMAIN`.
+
 ## Adding a win
 
 1. Add a line to the top of `entries` in [data/wins.js](data/wins.js): slug, event, year, rank and awards. The totals, sorting and page at `/wins/<slug>` follow from it.

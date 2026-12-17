@@ -1,4 +1,4 @@
-export const SITE_URL = 'https://liew-qijian.vercel.app';
+export const SITE_URL = 'https://derek2403.win';
 
 export const contacts = [
   { label: 'Email', value: 'derekliew0@gmail.com', href: 'mailto:derekliew0@gmail.com' },
