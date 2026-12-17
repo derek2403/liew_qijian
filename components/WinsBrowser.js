@@ -94,11 +94,12 @@ export default function WinsBrowser({ wins, years, current, view, setView, sort,
               <tbody key={year ?? 'all'}>
                 {year && (
                   <tr className="folder">
-                    <th colSpan={4} scope="rowgroup">
+                    <th colSpan={3} scope="rowgroup">
                       <button type="button" aria-expanded={!closed[year]} onClick={() => setClosed({ ...closed, [year]: !closed[year] })}>
                         <i className="tri" /><SmallFolderIcon />{year}<span>{rows.length} {rows.length === 1 ? 'win' : 'wins'}</span>
                       </button>
                     </th>
+                    <td className="c-date" />
                   </tr>
                 )}
                 {!(year && closed[year]) && rows.map((w) => (

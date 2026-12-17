@@ -324,6 +324,7 @@ img { image-rendering: pixelated; }
   .list, .list tbody { display: block; }
   .list thead { display: none; }
   .folder, .folder th { display: block; }
+  .folder td { display: none; }
   .folder button { height: 40px; }
   .list .row { display: grid; grid-template-columns: minmax(0, 1fr) auto; padding: 9px 12px; border-bottom: 1px solid var(--light); }
   .list .row td, .list .row td:nth-child(odd) { width: auto; height: auto; min-width: 0; padding: 0; border: 0; background: none; }
