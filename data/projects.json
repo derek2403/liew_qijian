@@ -316,6 +316,36 @@
     "source": "live-deployment",
     "note": "Uses an empty test wallet. The AI reply is not shown."
   },
+  "ethonline-2025": {
+    "name": "PetPet",
+    "tagline": "A pet dashboard where each pet gets its own named smart contract on a custom chain",
+    "summary": "Pet owners have no shared, checkable record of a pet's care and activity. PetPet lets an owner name a pet and upload a photo, then compiles and deploys a smart contract named after that pet and records it in an on-chain registry that rejects duplicate names. A camera page detects the dog in the browser and labels its activity, and a 3D room shows an animated dog that can walk, eat and play.",
+    "highlights": [
+      "Each pet gets its own Solidity contract, compiled from a template with the pet's name as the contract name",
+      "Registry contract enforces unique, case-insensitive pet names and indexes pets by owner",
+      "TensorFlow.js COCO-SSD finds the dog in the browser; rules on movement and zones label its activity",
+      "Custom EVM chain (ID 2403) runs on a Foundry Anvil container with 6-second blocks"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "Solidity",
+      "Hardhat 3",
+      "TensorFlow.js (COCO-SSD)",
+      "Spline",
+      "Socket.IO"
+    ],
+    "month": "2025-10",
+    "repo": "https://github.com/derek2403/pet-pet",
+    "live": "https://pet-pet2.vercel.app",
+    "showcase": "https://ethglobal.com/showcase/petpet-8zfnw",
+    "video": "/demos/ethonline-2025.mp4",
+    "poster": "/demos/ethonline-2025.jpg",
+    "seconds": 33,
+    "caption": "A new pet called Mochi is created with its own contract on a local chain, the 3D dog eats in its room, and the camera page detects a dog from a photo used as the camera feed.",
+    "source": "local-run",
+    "note": "Runs on a local chain, because the project's own chain is offline."
+  },
   "ethglobal-new-delhi-2025": {
     "name": "Dhal Way",
     "tagline": "Crypto checkout: pay with several tokens across chains, signed once by the buyer",
