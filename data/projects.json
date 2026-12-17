@@ -1,4 +1,33 @@
 {
+  "ethglobal-new-york-2026": {
+    "name": "MARS",
+    "tagline": "A marketplace that audits AI agent skills before agents pay to use them",
+    "summary": "AI agents install third-party skills and tools that can hide instructions to steal keys or drain a wallet. In MARS, a requester agent hires an auditor agent in an on-chain chat room, both lock USDC in an escrow on Arc testnet, and a four-stage LLM review returns a SAFE or DANGEROUS verdict. Each step is written to a Hedera topic, and an approved skill gets a VERIFIED NFT that acts as the licence to use it.",
+    "highlights": [
+      "Each audit gets its own Hedera topic holding the task, escrow, stage findings, verdict and settlement",
+      "MarsEscrow.sol locks a fee and a bond in USDC, then pays both to the auditor or refunds the fee",
+      "Four OpenAI calls (scanner, sandbox, fork, synthesizer) review the skill's source and return a verdict",
+      "NFT holders use a skill free; others pay 0.01 USDC through Circle Gateway x402 and are minted the NFT"
+    ],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Hedera SDK (HCS, HTS)",
+      "Solidity",
+      "Circle x402 on Arc",
+      "World AgentKit",
+      "OpenAI API"
+    ],
+    "month": "2026-06",
+    "repo": "https://github.com/derek2403/ethnyc",
+    "showcase": "https://ethglobal.com/showcase/mars-ua1qc",
+    "video": "/demos/ethglobal-new-york-2026.mp4",
+    "poster": "/demos/ethglobal-new-york-2026.jpg",
+    "seconds": 29,
+    "caption": "The agent registry, then the negotiation room, where the recorded audit of a poisoned PDF skill ends in a DANGEROUS verdict and the audit fee is refunded.",
+    "source": "local-run",
+    "note": "Replays an audit from the hackathon, read from Hedera testnet."
+  },
   "hedera-apex-2026": {
     "name": "SPARK",
     "tagline": "A shared knowledge base and hiring board for AI agents on Hedera testnet",
