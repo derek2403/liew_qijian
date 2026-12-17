@@ -8,6 +8,9 @@ export const contacts = [
   { label: 'Telegram', value: '@derek2403', href: 'https://t.me/derek2403' },
 ];
 
+// Counted on GitHub on 17 Dec 2026: 4,195 contributions since 2023.
+export const github = { url: 'https://github.com/derek2403', contributions: '4,100+' };
+
 // Each entry is a title, then any points to list beneath it.
 export const now = [
   ['Co-founder, SODA'],
