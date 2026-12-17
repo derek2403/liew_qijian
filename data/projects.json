@@ -1,4 +1,31 @@
 {
+  "bridg3-2024": {
+    "name": "LEarn",
+    "tagline": "Pixel-art browser game that teaches saving money, with a car shop tied to Sui NFTs",
+    "summary": "LEarn is a browser game about personal finance. Players walk around a pixel-art town, read a short lesson on saving money, answer a quiz question, try a simple stock choice, and spend in-game coins on cars that appear in a showcase. Players can sign in with Google to get a Sui address through zkLogin, and the code mints an NFT on Sui testnet to that address when they buy a car.",
+    "highlights": [
+      "Google sign-in is turned into a Sui address with Mysten's zkLogin library, so no wallet extension is needed",
+      "A Sui Move module defines the NFT and a mint function that sends it to the buyer's address",
+      "Buying a car updates the coin balance and, for signed-in players, calls the mint function on Sui testnet",
+      "The bank page's withdrawal code sends testnet SUI to the player and deducts in-game coins"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "Sui TypeScript SDK",
+      "Sui Move",
+      "zkLogin",
+      "Google OAuth"
+    ],
+    "month": "2024-07",
+    "repo": "https://github.com/derek2403/Learn2",
+    "video": "/demos/bridg3-2024.mp4",
+    "poster": "/demos/bridg3-2024.jpg",
+    "seconds": 31,
+    "caption": "A player walks around a pixel-art town, reads a lesson on saving money, answers a quiz question, buys a Ferrari with in-game coins and sees it in the showcase.",
+    "source": "local-run",
+    "note": "The lesson and coin balance are sample data."
+  },
   "tarumt-international-2024": {
     "name": "Insight Innovators",
     "tagline": "Flask app that flags sensitive data in text and encrypts it with AES-256",
