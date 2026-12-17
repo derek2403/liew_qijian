@@ -287,6 +287,35 @@
     "source": "live-deployment",
     "note": "Uses an empty test wallet and stops before payment."
   },
+  "token2049-singapore-2025": {
+    "name": "LeftAI",
+    "tagline": "Chat app that turns plain-English requests into Celo transfers, bill splits and staking",
+    "summary": "Sending crypto usually means copying long wallet addresses and working out amounts by hand. LeftAI is a chat app on Celo where you type something like \"Send $5 to @Alice Johnson\": the app swaps the contact name for a wallet address and the dollar amount for USDC, and a language model picks the action. It then shows a confirmation card, and transfers and staking are signed in the user's own wallet, while bill splits are saved as in-app payment requests.",
+    "highlights": [
+      "Model chooses between three actions: transfer_funds, request_payment and stake_celo",
+      "@names become wallet addresses and $ amounts become USDC in the browser before the model sees them",
+      "SimpleStaking contract on Celo mainnet mints stCELO 1:1 for deposited CELO and burns it on unstake",
+      "Detects Celo's MiniPay wallet and connects to it automatically"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "wagmi / viem",
+      "RainbowKit",
+      "RedPill AI (Phala) gpt-oss-20b",
+      "Solidity / Hardhat",
+      "MongoDB"
+    ],
+    "month": "2025-10",
+    "repo": "https://github.com/derek2403/token2049",
+    "live": "https://token2049-w944.vercel.app",
+    "video": "/demos/token2049-singapore-2025.mp4",
+    "poster": "/demos/token2049-singapore-2025.jpg",
+    "seconds": 28,
+    "caption": "A wallet connects to LeftAI on Celo, its balance opens, and a transfer and a three-way dinner split are typed using the @ contact picker.",
+    "source": "live-deployment",
+    "note": "Uses an empty test wallet. The AI reply is not shown."
+  },
   "ethglobal-new-delhi-2025": {
     "name": "Dhal Way",
     "tagline": "Crypto checkout: pay with several tokens across chains, signed once by the buyer",
