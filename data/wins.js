@@ -1,22 +1,23 @@
 import projects from './projects.json';
 
 // Newest first. `project` points at an entry in projects.json; null means there is nothing public to show.
+// A win that shares its project with another one can give its own month after the project.
 // `rank` drives the "Result" sort: 1 = first place or champion, 2 = second, 3 = third, 4 = finalist or prize, 5 = placed.
 const entries = [
   ['bnb-bangkok-2026', 'BNB Bangkok Hackathon', 2026, 1, ['1st place, Flap']],
   ['nvidia-dgx-spark-2026', 'NVIDIA DGX Spark Hackathon', 2026, 2, ['2nd place']],
   ['token2049-origins-2026', 'Token2049 Origins', 2026, 1, ['1st place, Solana']],
   ['ethglobal-tokyo-2026', 'ETHGlobal Tokyo', 2026, 1, ['1st place, ENS']],
-  ['startup-village-borneo-2026', 'Startup Village Borneo', 2026, 2, ['2nd place'], 'soda'],
+  ['startup-village-borneo-2026', 'Startup Village Borneo', 2026, 2, ['2nd place'], 'soda', 9],
   ['muba-2026', 'MUBA Hackathon', 2026, 5, ['Top 3–10, Gonka Router']],
   ['codex-hackathon-2026', 'Codex Hackathon', 2026, 4, ['ElevenLabs Prize']],
   ['superteam-worldcup-2026', 'Superteam Malaysia World Cup Hackathon', 2026, 3, ['3rd place']],
   ['ethglobal-new-york-2026', 'ETHGlobal New York', 2026, 1, ['1st place, Arc', '1st place, Hedera', '2nd place, World']],
   ['monad-blitz-nyc-2026', 'Monad Blitz NYC', 2026, 3, ['3rd place']],
-  ['hedera-apex-2026', 'Hedera Hello Future Apex', 2026, 1, ['1st place, OpenClaw track']],
-  ['solana-network-state-2026', 'Solana Network State Spring', 2026, 5, ['Honorable Mention'], 'soda'],
   ['ethglobal-cannes-2026', 'ETHGlobal Cannes', 2026, 1, ['1st place, World', '1st place, Hedera', '2nd place, 0G', 'Top 10 finalist']],
   ['ethcc-0g-2026', 'ETHCC 0G Zero Coding', 2026, 1, ['Champion']],
+  ['hedera-apex-2026', 'Hedera Hello Future Apex', 2026, 1, ['1st place, OpenClaw track']],
+  ['solana-network-state-2026', 'Solana Network State Spring', 2026, 5, ['Honorable Mention'], 'soda'],
   ['ethdenver-2026', 'ETHDenver', 2026, 1, ['1st place, 0G iNFT', '2nd place, Hedera SDK', 'Canton DevTools winner']],
   ['hackmoney-2026', 'ETHGlobal HackMoney', 2026, 4, ['ENS prize pool winner']],
   ['first-movers-vietnam-2026', 'First Movers Sprint Vietnam', 2026, 1, ['1st place, DeFi']],
@@ -29,8 +30,8 @@ const entries = [
   ['devquest-2025', 'DevQuest', 2025, 4, ['Top 10 finalist'], null],
   ['iota-malaysia-2025', 'IOTA Malaysia Hackathon', 2025, 5, ['6th–10th place']],
   ['imaginehack-2025', 'ImagineHack', 2025, 1, ['Champion']],
-  ['buidl-asia-seoul-2025', 'BUIDL Asia Seoul', 2025, 1, ['Overall champion', '1st place, Gensyn', '2nd place, Nethermind', 'NEAR winner']],
   ['easya-ripple-singapore-2025', 'EasyA x Ripple Singapore', 2025, 2, ['2nd place']],
+  ['buidl-asia-seoul-2025', 'BUIDL Asia Seoul', 2025, 1, ['Overall champion', '1st place, Gensyn', '2nd place, Nethermind', 'NEAR winner']],
   ['ethglobal-taipei-2025', 'ETHGlobal Taipei', 2025, 2, ['2nd place, 1inch', 'Celo prize pool winner']],
   ['ethglobal-trifecta-2025', 'ETHGlobal Trifecta', 2025, 2, ['2nd place, TEE track', 'Finalist']],
   ['eigen-games-2025', 'Eigen Games ETHDenver', 2025, 3, ['3rd place, Hyperbolic']],
@@ -44,17 +45,16 @@ const entries = [
   ['ethglobal-singapore-2024', 'ETHGlobal Singapore', 2024, 4, ['NEAR winner', 'Worldcoin prize pool winner']],
   ['apubcc-buildstation-2024', 'APUBCC Buildstation', 2024, 2, ['2nd place']],
   ['apubcc-devmatch-2024', 'APUBCC DevMatch', 2024, 1, ['Aptos champion']],
+  ['monash-hackfest-2024', 'Monash Hackfest', 2024, 5, ['9th place']],
   ['bridg3-2024', 'Bridg3 Hackathon', 2024, 3, ['3rd place, Sui']],
   ['hackinsan-2024', 'Hackinsan', 2024, 1, ['Champion']],
   ['tarumt-international-2024', 'TARUMT International Hackathon', 2024, 5, ['Top 8']],
-  ['monash-hackfest-2024', 'Monash Hackfest', 2024, 5, ['9th place']],
   ['um-dsdr-2024', 'UM DSDR', 2024, 5, ['Consolation award'], null],
 ];
 
-export const wins = entries.map(([slug, event, year, rank, awards, key = slug], order) => {
+export const wins = entries.map(([slug, event, year, rank, awards, key = slug, ownMonth], order) => {
   const project = (key && projects[key]) || null;
-  // A project shared by several wins has no single month, so those show the year alone.
-  const month = key === slug && project?.month ? Number(project.month.slice(5)) : null;
+  const month = ownMonth || (key === slug && project?.month ? Number(project.month.slice(5)) : null);
   return { slug, event, year, month, rank, awards, order, project };
 });
 

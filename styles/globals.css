@@ -192,7 +192,7 @@ img { image-rendering: pixelated; }
 .list thead th { position: sticky; top: 0; z-index: 2; padding: 0; text-align: left; background: var(--light); }
 .list thead button { width: 100%; height: 26px; padding: 0 8px; text-align: left; background: var(--light); border-bottom: 1px solid #333; box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 var(--shade); }
 .list thead [aria-sort] button { background: #aaa; box-shadow: inset 1px 1px 0 #ccc, inset -1px -1px 0 #777; }
-.c-project { width: 27%; } .c-event { width: 33%; } .c-rank { width: 28%; } .c-date { width: 12%; }
+.c-project { width: 27%; } .c-event { width: 33%; } .c-date { width: 98px; }
 .list td { height: 29px; padding: 0 8px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; border-bottom: 1px solid var(--pale); }
 .list td:nth-child(odd) { background: rgb(0 0 0 / .025); }
 .list .row { position: relative; }
@@ -212,6 +212,11 @@ img { image-rendering: pixelated; }
 .tri { width: 0; height: 0; border: solid transparent; border-width: 5px 0 5px 8px; border-left-color: #6a6ab8; transition: transform .12s steps(2); }
 [aria-expanded='true'] > .tri { transform: rotate(90deg); }
 .label { display: inline-block; width: 11px; height: 11px; margin-right: 8px; background: var(--gold); border: 1px solid #6b3d06; vertical-align: -1px; }
+
+@media (min-width: 900px) {
+  /* Grouped by year already, so a narrow window gives the date's room to the result. */
+  @container (max-width: 640px) { .c-date { display: none; } }
+}
 
 /* Icon view */
 .year { padding: 12px 14px 0; font: 20px/1 var(--ui); }
@@ -239,7 +244,7 @@ img { image-rendering: pixelated; }
 .contacts dt { width: 84px; color: var(--muted); }
 
 /* Player */
-.win-player .win-body { container-type: inline-size; }
+.win-player .win-body, .win-wins .win-body { container-type: inline-size; }
 .player { flex: 1; min-height: 0; overflow: auto; background: #fff; }
 .player { display: flex; flex-direction: column; }
 /* Narrow: one column, reading movie, summary, details, build notes. The columns only exist when there is room. */
