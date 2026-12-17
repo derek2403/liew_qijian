@@ -13,7 +13,7 @@ const COLUMNS = [
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 export const when = (w) => (w.month ? `${MONTHS[w.month - 1]} ${w.year}` : String(w.year));
 
-const FILTERS = {
+export const FILTERS = {
   all: ['All results', () => true],
   first: ['First places', (w) => w.rank === 1],
   podium: ['Top three', (w) => w.rank <= 3],
@@ -26,7 +26,7 @@ const compare = {
   date: (a, b) => a.order - b.order,
 };
 
-const matches = (w, q) =>
+export const matches = (w, q) =>
   [w.event, w.year, ...w.awards, w.project?.name, w.team?.name, w.project?.tagline, ...(w.project?.stack || [])].join(' ').toLowerCase().includes(q);
 
 export default function WinsBrowser({ wins, years, current, view, setView, sort, setSort, onOpen }) {

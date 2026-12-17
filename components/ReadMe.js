@@ -12,6 +12,36 @@ const Entries = ({ items }) => (
   </ul>
 );
 
+// Shared with the phone layout in Handheld.js.
+export const Soda = ({ onOpen }) => (
+  <p>
+    <Link href="/wins/startup-village-borneo-2026" prefetch={false} onClick={onOpen}>SODA</Link> lets a Solana wallet or
+    program own addresses on other chains and sign transactions from them. Connect Phantom, approve one Solana transaction, and
+    use Aave on Base, with no second wallet and no bridge. The prototype runs end to end on Solana devnet and Base Sepolia. It
+    has not been audited.
+  </p>
+);
+
+export const Background = () => (
+  <>
+    <h3>Current roles</h3>
+    <Entries items={now} />
+    <h3>Before that</h3>
+    <Entries items={before} />
+    <h3>Education</h3>
+    <Entries items={education} />
+
+    <h3>Interests</h3>
+    <p>Cross-chain and protocol infrastructure, trusted execution environments, threshold cryptography, DeFi.</p>
+
+    <h3>Outside coding</h3>
+    <p>
+      Basketball, travel, photography and music. My photos are on{' '}
+      <a href="https://vsco.co/derek2403/gallery" target="_blank" rel="noreferrer">VSCO</a>.
+    </p>
+  </>
+);
+
 export default function ReadMe({ stats, isHome, onOpenSoda }) {
   const Name = isHome ? 'h1' : 'p';
   return (
@@ -32,28 +62,9 @@ export default function ReadMe({ stats, isHome, onOpenSoda }) {
       <p>Each one is listed in Hackathon Wins. Pick a project to watch it run.</p>
 
       <h3>Building now</h3>
-      <p>
-        <Link href="/wins/startup-village-borneo-2026" prefetch={false} onClick={onOpenSoda}>SODA</Link> lets a Solana wallet or
-        program own addresses on other chains and sign transactions from them. Connect Phantom, approve one Solana transaction, and
-        use Aave on Base, with no second wallet and no bridge. The prototype runs end to end on Solana devnet and Base Sepolia. It
-        has not been audited.
-      </p>
+      <Soda onOpen={onOpenSoda} />
 
-      <h3>Current roles</h3>
-      <Entries items={now} />
-      <h3>Before that</h3>
-      <Entries items={before} />
-      <h3>Education</h3>
-      <Entries items={education} />
-
-      <h3>Interests</h3>
-      <p>Cross-chain and protocol infrastructure, trusted execution environments, threshold cryptography, DeFi.</p>
-
-      <h3>Outside coding</h3>
-      <p>
-        Basketball, travel, photography and music. My photos are on{' '}
-        <a href="https://vsco.co/derek2403/gallery" target="_blank" rel="noreferrer">VSCO</a>.
-      </p>
+      <Background />
 
       <h3 id="contact">Contact</h3>
       <dl className="contacts">
