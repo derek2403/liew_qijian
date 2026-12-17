@@ -1,4 +1,33 @@
 {
+  "buidl-asia-seoul-2025": {
+    "name": "Cure Me Baby",
+    "tagline": "An AI therapy companion in a 3D room, with chat that draws on your own documents",
+    "summary": "Cure Me Baby is a web app for people who want to talk through how they feel in private. You log your mood, walk a character around a 3D room, open a wall of memory orbs, and chat with an AI companion. The chat searches documents you upload (embedded with Upstage, stored in Qdrant) and answers with Llama 3.3 70B through Phala's RedPill API, and a NEAR contract handles monthly subscriptions.",
+    "highlights": [
+      "Chat embeds each message with Upstage, searches Qdrant for 15 matches, then prompts Llama 3.3 70B",
+      "NEAR contract in TypeScript takes a deposit and extends the subscriber's expiry by 30 days",
+      "Evaluate & Improve runs an adapted Gensyn RL Swarm script, then asks Llama for 3 to 5 suggestions",
+      "Image API summarises content with Llama 3.3 70B and draws a picture with DALL-E 2"
+    ],
+    "stack": [
+      "Next.js",
+      "React Three Fiber",
+      "Qdrant",
+      "Upstage API",
+      "Llama 3.3 70B (Phala RedPill)",
+      "NEAR (near-sdk-js)",
+      "Gensyn RL Swarm"
+    ],
+    "month": "2025-04",
+    "repo": "https://github.com/derek2403/CureMeBaby",
+    "showcase": "https://devfolio.co/projects/cure-me-baby-20c7",
+    "video": "/demos/buidl-asia-seoul-2025.mp4",
+    "poster": "/demos/buidl-asia-seoul-2025.jpg",
+    "seconds": 26,
+    "caption": "A visitor picks a mood, walks a character through a 3D room to a wall of memory orbs, opens one, then opens the AI chat and its document upload panel.",
+    "source": "local-run",
+    "note": "The memory shown is sample text. The AI chat is not run."
+  },
   "ethglobal-trifecta-2025": {
     "name": "TeeTee",
     "tagline": "Runs one language model split across two secure enclaves, paid for with on-chain tokens",
