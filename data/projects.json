@@ -28,6 +28,34 @@
     "source": "live-deployment",
     "note": "The Apple market shown is the app's built-in simulation."
   },
+  "token2049-origins-2026": {
+    "name": "SODA Intents",
+    "tagline": "Swap SOL on Solana for ETH on Base through competing solver bots, with no bridge",
+    "summary": "Moving value between chains usually means a bridge, a wrapped token or escrow contracts on both sides. SODA Intents lets a user sell SOL on Solana devnet and receive native ETH on Base Sepolia: solver bots compete through an on-chain Dutch auction, or send quotes that the user accepts by signing a message. One Solana transaction then pays the solver and requests the ETH payout. A two-party signing committee signs that payout from an address with no single private key, and Solana checks the signature before it is recorded as complete.",
+    "highlights": [
+      "Anchor program runs the Dutch auction, SOL escrow and solver ledger, and requests payout signatures by CPI",
+      "RFQ mode: the user signs a message and the program verifies the ed25519 signature on-chain",
+      "Chainlink CRE workflow, run in simulation, records a Base deposit on Solana devnet; a Credit record stops it being credited twice",
+      "Solver bot prices from Pyth SOL/USD and ETH/USD feeds, fills orders and raises gas on stuck payouts"
+    ],
+    "stack": [
+      "Solana",
+      "Anchor (Rust)",
+      "TypeScript",
+      "Next.js",
+      "Chainlink CRE",
+      "Pyth",
+      "Base Sepolia"
+    ],
+    "month": "2026-10",
+    "repo": "https://github.com/derek2403/2026token2049",
+    "video": "/demos/token2049-origins-2026.mp4",
+    "poster": "/demos/token2049-origins-2026.jpg",
+    "seconds": 31,
+    "caption": "A wallet connects to the swap page and picks ETH on Base, a Base address is derived from that Solana wallet, then the project's command-line tools read a completed devnet swap and a recorded Base deposit.",
+    "source": "local-run",
+    "note": "Uses an empty test wallet, then reads a swap completed earlier on devnet."
+  },
   "muba-2026": {
     "name": "Puffer",
     "tagline": "A Sui testnet wallet for AI agents that sends risky payments to a Ledger for approval",
