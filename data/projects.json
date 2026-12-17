@@ -1,4 +1,34 @@
 {
+  "ethglobal-new-delhi-2025": {
+    "name": "Dhal Way",
+    "tagline": "Crypto checkout: pay with several tokens across chains, signed once by the buyer",
+    "summary": "Paying a merchant in crypto usually means both sides must use the same token on the same network. Dhal Way lets a buyer split one payment across tokens on several testnets and sign a single EIP-712 message, while the merchant sets which tokens and chains they prefer to receive. A relayer checks the signature and deposits each part into an escrow contract on its own chain. In this prototype the relayer's wallet supplies the native tokens, and other tokens need a prior approval from the buyer. A separate LayerZero script demonstrates moving a test USDC token from Sepolia to Hedera.",
+    "highlights": [
+      "One EIP-712 signature covers every payment leg, though ERC-20 legs also need a prior escrow approval",
+      "Relay route is configured for escrow contracts on Ethereum Sepolia, Flow EVM Testnet and Hedera Testnet",
+      "Solidity escrow tracks balances per merchant and token; merchants withdraw all their tokens in one call",
+      "Pay page reads live USD prices from Pyth's Hermes API and caps a checkout at $100"
+    ],
+    "stack": [
+      "Next.js",
+      "Solidity",
+      "Hardhat",
+      "ethers.js",
+      "wagmi / RainbowKit",
+      "LayerZero OFT",
+      "Pyth"
+    ],
+    "month": "2025-09",
+    "repo": "https://github.com/derek2403/ethindia",
+    "live": "https://ethindia-gold.vercel.app",
+    "showcase": "https://ethglobal.com/showcase/dhal-way-z7hc8",
+    "video": "/demos/ethglobal-new-delhi-2025.mp4",
+    "poster": "/demos/ethglobal-new-delhi-2025.jpg",
+    "seconds": 32,
+    "caption": "A merchant splits incoming payments 50% USDC on Hedera, 25% PYUSD on Sepolia and 25% FLOW on Flow, reviews the claim summary, and opens a payment QR code.",
+    "source": "live-deployment",
+    "note": "Uses an empty test wallet. No payment is sent."
+  },
   "iota-malaysia-2025": {
     "name": "Cap Attendance",
     "tagline": "Face-verified class attendance with records and token rewards on IOTA testnet",
