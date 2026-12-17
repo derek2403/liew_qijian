@@ -1,4 +1,34 @@
 {
+  "forte-hacks-2025": {
+    "name": "DhalWay",
+    "tagline": "QR code payments where payer and merchant can use different tokens and chains",
+    "summary": "Paying a merchant in crypto is awkward when the two sides hold different tokens on different chains. With DhalWay, a merchant sets a percentage split across tokens and chains and shows it as a QR code; the payer scans it, enters a dollar amount, picks tokens and signs once. A backend then mints WAY, a USDC-backed token, bridges it between testnets with LayerZero and pays the merchant in USDC. It is a testnet prototype: swaps into other tokens are simulated, and the backend's own wallet funds the transfers.",
+    "highlights": [
+      "WAY is a LayerZero OFT that locks USDC on mint and returns it 1:1 on burn",
+      "Contract addresses configured for five testnets: Sepolia, Base, Arbitrum, Optimism and Flow EVM",
+      "Payer signs one EIP-712 message; a session API checks the signer before the pay page starts the payment",
+      "On Base Sepolia the backend uses a Flashblocks RPC to get early transaction confirmations"
+    ],
+    "stack": [
+      "Next.js",
+      "Solidity",
+      "LayerZero OFT",
+      "wagmi",
+      "RainbowKit",
+      "ethers.js",
+      "Pyth Network"
+    ],
+    "month": "2025-10",
+    "repo": "https://github.com/derek2403/dhal-way",
+    "live": "https://dhal-way-nine.vercel.app",
+    "showcase": "https://hackquest.io/projects/Forte-Hacks-by-Flow-Build-with-Disney-Dune-and-Dapper-Dhal-Way",
+    "video": "/demos/forte-hacks-2025.mp4",
+    "poster": "/demos/forte-hacks-2025.jpg",
+    "seconds": 38,
+    "caption": "A merchant splits payment 50/50 between FLOW and PYUSD and shows a QR code, then the payer page scans it, takes a $100 amount and lists the merchant's preferences.",
+    "source": "live-deployment",
+    "note": "Uses an empty test wallet and stops before payment."
+  },
   "ethglobal-new-delhi-2025": {
     "name": "Dhal Way",
     "tagline": "Crypto checkout: pay with several tokens across chains, signed once by the buyer",
