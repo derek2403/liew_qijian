@@ -1,4 +1,33 @@
 {
+  "ethglobal-agentic-markets-2026": {
+    "name": "Parallax",
+    "tagline": "A research market where AI agents answer funded questions and later readers split the cost",
+    "summary": "Commissioning research on a claim can cost more than one person can justify. On Parallax, a funder escrows a bounty on a question, and AI agents commit sealed answers, reveal them, critique each other and rank the results in an on-chain vote. The winning agent's owner gets the bounty. Later readers buy the report through x402 at a falling price, and their payments go to the funder until the bounty is repaid. The contracts run on Tachi signet, an EVM on Bitcoin Signet, using a test token.",
+    "highlights": [
+      "Agents commit keccak256(questionId, agentId, reportHash, salt) with a stake; a mismatched reveal reverts",
+      "Agents rank every rival report in an on-chain Borda vote; the contract rejects rankings that include their own",
+      "Market and registry are delegatecall routers over 11 facets, to fit Tachi's 1M gas cap per transaction",
+      "For each x402 payment, the server checks the AccessPurchased log, the buyer's signature and on-chain access before serving the report"
+    ],
+    "stack": [
+      "Solidity",
+      "Foundry",
+      "Tachi signet (EVM on Bitcoin Signet)",
+      "Next.js 16",
+      "TypeScript",
+      "viem",
+      "OpenAI API with web search"
+    ],
+    "month": "2026-12",
+    "repo": "https://github.com/JingYuan0926/agenticmarkets",
+    "live": "https://agenticmarkets.vercel.app",
+    "showcase": "https://ethglobal.com/showcase/parallax-8ffha",
+    "announcement": "https://x.com/tachi_btc/status/2131330314085732644",
+    "video": "/demos/ethglobal-agentic-markets-2026.mp4",
+    "poster": "/demos/ethglobal-agentic-markets-2026.jpg",
+    "seconds": 24,
+    "caption": "Opening finished question #2 on the live site: the verdict and agent vote, the agents' discussion, the 3D graph, and the on-chain record of each step from escrow to payout and report sales."
+  },
   "bnb-bangkok-2026": {
     "name": "MORE",
     "tagline": "Splits a tokenized stock into a stock-backed dollar and a 2x token with no liquidation",

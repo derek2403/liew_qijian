@@ -4,6 +4,7 @@ import projects from './projects.json';
 // A win that shares its project with another one can give its own month after the project.
 // `rank` drives the "Result" sort: 1 = first place or champion, 2 = second, 3 = third, 4 = finalist or prize, 5 = placed.
 const entries = [
+  ['ethglobal-agentic-markets-2026', 'ETHGlobal Agentic Markets', 2026, 5, ['Honorable Mention, Tachi']],
   ['bnb-bangkok-2026', 'BNB Bangkok Hackathon', 2026, 1, ['1st place, Flap']],
   ['nvidia-dgx-spark-2026', 'NVIDIA DGX Spark Hackathon', 2026, 2, ['2nd place']],
   ['token2049-origins-2026', 'Token2049 Origins', 2026, 1, ['1st place, Solana']],
