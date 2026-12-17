@@ -26,6 +26,35 @@
     "source": "local-run",
     "note": "The lesson and coin balance are sample data."
   },
+  "hackinsan-2024": {
+    "name": "Motion Capture Web App",
+    "tagline": "Website that tracks a visitor's body by webcam and uses it to control on-screen demos",
+    "summary": "A website for a motion capture company, where visitors can try the idea in the browser instead of only reading about it. It opens the webcam, finds the person's body joints with the MoveNet model in TensorFlow.js, and uses them to move a 3D cartoon character. A second demo plays a basketball shot when the visitor raises both hands above their shoulders.",
+    "highlights": [
+      "MoveNet Thunder finds body keypoints in the browser; no video is sent to a server for tracking",
+      "Keypoints move the spine and head bones of an FBX character rendered with React Three Fiber",
+      "A basketball clip plays when both wrists are at least 50 px above the shoulders",
+      "Includes a face-api.js expression detector component, though no page in the repo uses it"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TensorFlow.js",
+      "MoveNet",
+      "Three.js",
+      "React Three Fiber",
+      "face-api.js"
+    ],
+    "month": "2024-07",
+    "repo": "https://github.com/derek2403/Motion-Capture-Web-App",
+    "live": "https://insan-inky.vercel.app/",
+    "video": "/demos/hackinsan-2024.mp4",
+    "poster": "/demos/hackinsan-2024.jpg",
+    "seconds": 25,
+    "caption": "A 3D cartoon character leans and stretches as the site tracks a basketball player in the camera panel, then a second demo plays a jump shot when raised hands are detected.",
+    "source": "live-deployment",
+    "note": "The camera is fed a basketball clip like the one in the project."
+  },
   "tarumt-international-2024": {
     "name": "Insight Innovators",
     "tagline": "Flask app that flags sensitive data in text and encrypts it with AES-256",
