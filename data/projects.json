@@ -29,6 +29,36 @@
     "source": "live-deployment",
     "note": "Uses an empty test wallet. No payment is sent."
   },
+  "ethtokyo-2025": {
+    "name": "Toku Kaigan",
+    "tagline": "Anime-style AI mental health companion with a 3D world and a manga diary",
+    "summary": "Stigma and privacy worries keep many people, especially in Japan, from seeking mental health support. Toku Kaigan offers an anonymous alternative: you walk a character through a small 3D world to a room where an animated companion asks how you feel and takes your questions. In the code, three AI agents with different specialist roles answer, critique each other and vote, and a fourth AI call turns the result into one short reply.",
+    "highlights": [
+      "Each question goes through three AI rounds (answer, critique, vote), then a judge model writes one reply",
+      "The three agents are prompted as a clinical psychologist, a psychiatrist and a holistic counselor",
+      "The companion is a Live2D model in PixiJS; the island uses Three.js and the diary book React Three Fiber",
+      "Subscription contract only accepts wallets holding a Mizuhiki identity token (SBT)"
+    ],
+    "stack": [
+      "Next.js",
+      "React Three Fiber / Three.js",
+      "Live2D with PixiJS",
+      "RedPill API (gpt-4o-mini)",
+      "Solidity",
+      "Privy",
+      "viem"
+    ],
+    "month": "2025-09",
+    "repo": "https://github.com/derek2403/ethtokyo",
+    "live": "https://ethtokyo-nine.vercel.app",
+    "showcase": "https://taikai.network/ethtokyo/hackathons/hackathon-2025/projects/cmfkcqt5104d5gq91wggvle9k/idea",
+    "video": "/demos/ethtokyo-2025.mp4",
+    "poster": "/demos/ethtokyo-2025.jpg",
+    "seconds": 31,
+    "caption": "A character walks across a 3D island to a Japanese room with an animated companion, a mood is picked, and the manga diary and a sample memory page open.",
+    "source": "live-deployment",
+    "note": "The diary page is sample content. The AI chat is not shown."
+  },
   "iota-malaysia-2025": {
     "name": "Cap Attendance",
     "tagline": "Face-verified class attendance with records and token rewards on IOTA testnet",
