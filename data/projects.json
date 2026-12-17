@@ -404,6 +404,35 @@
     "source": "existing-footage",
     "note": "The AI features are currently offline on the live site."
   },
+  "easya-ripple-singapore-2025": {
+    "name": "Wiser",
+    "tagline": "A virtual debit card prototype tied to a crypto wallet, built on the XRP Ledger testnet",
+    "summary": "Most crypto debit cards make users convert and preload money before they can spend it. Wiser is a prototype where a user completes an identity form, gets an identity record on the XRP Ledger testnet, and requests a virtual card tied to their wallet address. The identity checks are simulated. When a test card payment is made, the code simulates the card authorization through Marqeta's sandbox, then looks for an RLUSD to XRP route on the XRP Ledger testnet and submits that payment from a preset test wallet, not the user's own.",
+    "highlights": [
+      "KYC form submission creates and funds a new XRPL testnet wallet, then writes its DID link in an AccountSet transaction",
+      "Card API creates a Marqeta sandbox cardholder and a virtual card whose token is derived from the user's wallet address",
+      "Test payments call Marqeta's authorization simulator, then ripple_path_find for an RLUSD to XRP route",
+      "Wallet connection supports Crossmark for XRPL and MetaMask for EVM addresses"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "xrpl.js",
+      "Marqeta Sandbox API",
+      "Crossmark SDK",
+      "Tailwind CSS",
+      "Framer Motion"
+    ],
+    "month": "2025-06",
+    "repo": "https://github.com/derek2403/EasyA-Wiser",
+    "live": "https://easy-a-wiser-1nkw-xi.vercel.app",
+    "video": "/demos/easya-ripple-singapore-2025.mp4",
+    "poster": "/demos/easya-ripple-singapore-2025.jpg",
+    "seconds": 31,
+    "caption": "A visitor fills in the five-step identity form with sample details, receives a DID, and sees the matching successful transaction on the XRP Ledger testnet explorer.",
+    "source": "live-deployment",
+    "note": "All details are made up, and the identity check is simulated."
+  },
   "buidl-asia-seoul-2025": {
     "name": "Cure Me Baby",
     "tagline": "An AI therapy companion in a 3D room, with chat that draws on your own documents",
