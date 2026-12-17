@@ -106,7 +106,7 @@ export default function WinsBrowser({ wins, years, current, view, setView, sort,
                     <td className="c-project">
                       <Link href={`/wins/${w.slug}`} prefetch={false} onClick={(e) => open(e, w)} aria-current={current === w.slug || undefined}>
                         {w.project?.video ? <MovieIcon /> : <PlainDocIcon />}
-                        <span>{w.project?.name || <em>Not public</em>}</span>
+                        <span>{w.project?.name || `${w.event} entry`}</span>
                       </Link>
                     </td>
                     <td className="c-event">{w.event}</td>
@@ -133,7 +133,7 @@ export default function WinsBrowser({ wins, years, current, view, setView, sort,
                     <span className="thumb">
                       {w.project?.poster ? <Image src={w.project.poster} alt="" width={320} height={200} sizes="180px" /> : <PlainDocIcon size={48} />}
                     </span>
-                    <b>{w.project?.name || 'Not public'}</b>
+                    <b>{w.project?.name || `${w.event} entry`}</b>
                     <small>{w.event}</small>
                     <small>{w.awards[0]}</small>
                   </Link>

@@ -84,7 +84,7 @@ export default function Player({ win, position, total, onStep }) {
           <div className="lead">
             <h1>{p?.name || win.event}</h1>
             {p?.tagline && <p className="tagline">{p.tagline}</p>}
-            {p?.summary ? <p>{p.summary}</p> : <p>This project has no public repository, so there is no demo to show here.</p>}
+            {p?.summary ? <p>{p.summary}</p> : <p>There is no demo for this one, only the result.</p>}
           </div>
           <dl className="facts">
             <dt>Result</dt>
