@@ -3,8 +3,11 @@ import { before, contacts, education, now } from '@/data/profile';
 
 const Entries = ({ items }) => (
   <ul className="entries">
-    {items.map(([title, note]) => (
-      <li key={title}><b>{title}</b>{note && <span>{note}</span>}</li>
+    {items.map(([title, ...points]) => (
+      <li key={title}>
+        {title}
+        {points.length > 0 && <ul>{points.map((point) => <li key={point}>{point}</li>)}</ul>}
+      </li>
     ))}
   </ul>
 );

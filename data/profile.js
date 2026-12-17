@@ -8,21 +8,21 @@ export const contacts = [
   { label: 'Telegram', value: '@derek2403', href: 'https://t.me/derek2403' },
 ];
 
+// Each entry is a title, then any points to list beneath it.
 export const now = [
   ['Co-founder, SODA', 'Cross-chain ownership and signing on Solana'],
-  ['Oasis Protocol Sentinel', ''],
+  ['Oasis Protocol Sentinel'],
   ['Core Team, Claw Collective', 'Formerly OpenClaw KL'],
 ];
 
-export const before = [
-  ['Guild Lead, Superteam Malaysia', ''],
-  ['Intern, ALPHV Technologies', ''],
-];
+export const before = [['Guild Lead, Superteam Malaysia'], ['Intern, ALPHV Technologies']];
 
 export const education = [
   [
     'Bachelor of Computer Science, Data Science',
-    'Tunku Abdul Rahman University of Management and Technology (TARUMT), from 2024. Founded the TARUMT Blockchain Club. Dean’s List and President’s List, 2024.',
+    'Tunku Abdul Rahman University of Management and Technology (TARUMT), from 2024',
+    'Founded the TARUMT Blockchain Club',
+    'Dean’s List and President’s List, 2024',
   ],
   ['A-Levels: Computer Science, Physics, Mathematics', 'TARUMT, 2022–2024'],
 ];

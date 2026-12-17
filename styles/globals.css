@@ -237,9 +237,9 @@ img { image-rendering: pixelated; }
 .masthead { display: flex; align-items: flex-end; gap: 16px; margin-bottom: 18px; }
 .masthead p { margin: 0; }
 .readme .name { margin: 0 0 5px; font: 40px/42px var(--ui); text-wrap: balance; }
-.entries li { margin-bottom: 7px; }
-.entries b { display: block; font-weight: 700; }
-.entries span { color: var(--muted); }
+.entries { padding-left: 18px; list-style: square; }
+.entries > li { margin-bottom: 6px; }
+.entries ul { padding-left: 18px; list-style: '-  '; color: var(--muted); }
 .contacts div { display: flex; gap: 10px; padding: 3px 0; }
 .contacts dt { width: 84px; color: var(--muted); }
 
