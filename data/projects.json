@@ -1,4 +1,33 @@
 {
+  "hackmoney-2026": {
+    "name": "OnlyTruth",
+    "tagline": "A prediction market that prices three related yes/no questions as one market",
+    "summary": "Related prediction markets usually split their liquidity and can show odds that contradict each other. OnlyTruth combines three yes/no questions into eight possible outcomes, each with its own order book, and adds those prices up to get the odds for each question. Users can trade one question, a combination or an exact outcome, and can buy an exact outcome by sending Sepolia ETH to its ENS name.",
+    "highlights": [
+      "Sending ETH to iranwar-yyy.onlytruth.eth calls a per-outcome receiver contract that mints outcome tokens",
+      "A Node server polls for CornerPurchased events and fills a matching buy on the outcome's order book",
+      "SwapRouter.sol uses minimal proxy clones to deploy 8 token and 8 receiver contracts per market",
+      "LS-LMSR pricing math is written in plain JavaScript and calibrated from the seeded order books"
+    ],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Solidity",
+      "ENS",
+      "viem / wagmi",
+      "Yellow Nitrolite SDK",
+      "Three.js"
+    ],
+    "month": "2026-02",
+    "repo": "https://github.com/derek2403/hackmoney",
+    "showcase": "https://ethglobal.com/showcase/onlytruth-h9f7n",
+    "video": "/demos/hackmoney-2026.mp4",
+    "poster": "/demos/hackmoney-2026.jpg",
+    "seconds": 36,
+    "caption": "A trader explores the eight combined outcomes as a 3D cube and a table, buys one by sending test ETH to its ENS name, then sells part of the position.",
+    "source": "local-run",
+    "note": "Runs on a local fork of Sepolia with a test wallet."
+  },
   "first-movers-vietnam-2026": {
     "name": "Phởcast",
     "tagline": "Prediction market on Sui that prices three related yes/no questions as one joint market",
