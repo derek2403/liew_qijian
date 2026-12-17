@@ -51,15 +51,12 @@ const entries = [
   ['um-dsdr-2024', 'UM DSDR', 2024, 5, ['Consolation award'], null],
 ];
 
-export const wins = entries.map(([slug, event, year, rank, awards, project = slug], order) => ({
-  slug,
-  event,
-  year,
-  rank,
-  awards,
-  order,
-  project: (project && projects[project]) || null,
-}));
+export const wins = entries.map(([slug, event, year, rank, awards, key = slug], order) => {
+  const project = (key && projects[key]) || null;
+  // A project shared by several wins has no single month, so those show the year alone.
+  const month = key === slug && project?.month ? Number(project.month.slice(5)) : null;
+  return { slug, event, year, month, rank, awards, order, project };
+});
 
 export const winBySlug = Object.fromEntries(wins.map((w) => [w.slug, w]));
 export const years = [...new Set(wins.map((w) => w.year))];
