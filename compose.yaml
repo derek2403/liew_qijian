@@ -1,0 +1,39 @@
+# Portfolio on the home server: /srv/projects/portfolio
+# Public traffic: Cloudflare Tunnel -> Traefik -> this container.
+# No host ports are published, and there is no database or stored data.
+
+services:
+  app:
+    build:
+      context: .
+    image: portfolio-app:local
+    container_name: portfolio-app
+    restart: unless-stopped
+
+    networks:
+      - proxy
+
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=proxy
+      - traefik.http.routers.portfolio.rule=Host(`${APP_DOMAIN}`)
+      - traefik.http.routers.portfolio.entrypoints=web
+      - traefik.http.services.portfolio.loadbalancer.server.port=3000
+
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3000/').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+    security_opt:
+      - no-new-privileges:true
+
+networks:
+  proxy:
+    external: true
