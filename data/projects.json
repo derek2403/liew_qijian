@@ -547,6 +547,35 @@
     "source": "local-run",
     "note": "Shows the interface only. No model is trained."
   },
+  "ethglobal-agentic-2025": {
+    "name": "4AI 1Human",
+    "tagline": "Chat app where four AI agents write, deploy and call smart contracts on Flow testnet",
+    "summary": "Standard wallets can send funds but cannot attach custom conditions without someone writing a contract. In 4AI 1Human you describe the rule in plain English: one agent routes the request and another writes a Solidity contract, compiles it with Hardhat and passes it to your wallet to deploy on Flow's EVM testnet. For an existing contract, two other agents read its ABI from the block explorer, pick the matching function, fill in the parameters and prepare the call for your wallet to sign.",
+    "highlights": [
+      "Codey streams its progress to the chat over server-sent events while Hardhat compiles the generated Solidity",
+      "Vee fetches a contract's ABI from Flow's block explorer and has the model map a request to one function",
+      "Chat messages are encrypted into three shares in the browser with Nillion's nilQL before being stored",
+      "A custom EigenLayer service contract on Holesky checks an AI key's signature over a hash of the chat"
+    ],
+    "stack": [
+      "Next.js",
+      "React Three Fiber",
+      "ethers.js",
+      "Solidity",
+      "Hardhat",
+      "OpenAI API",
+      "Nillion SecretVault"
+    ],
+    "month": "2025-02",
+    "repo": "https://github.com/derek2403/4AI-1Human",
+    "showcase": "https://ethglobal.com/showcase/4ai-1human-ifsyf",
+    "video": "/demos/ethglobal-agentic-2025.mp4",
+    "poster": "/demos/ethglobal-agentic-2025.jpg",
+    "seconds": 35,
+    "caption": "A plain-English request for a PIN-locked FLOW transfer is turned into a compiled contract, then the app connects to an existing Flow testnet contract and prepares an increment call.",
+    "source": "local-run",
+    "note": "A small local AI model stands in for OpenAI. Nothing is deployed."
+  },
   "uitm-mini-hackathon-2025": {
     "name": "AI NFT Minter",
     "tagline": "Web app that turns a text prompt into an image and mints it as a Solana NFT",
