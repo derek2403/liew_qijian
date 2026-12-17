@@ -10,9 +10,12 @@ function Movie({ project }) {
   const [time, setTime] = useState(0);
   const [length, setLength] = useState(project.seconds || 0);
 
+  // Both layouts are in the served page, so the clip is only fetched once this one is known to be on screen.
+  const [src, setSrc] = useState(null);
+  useEffect(() => { if (video.current.offsetParent) setSrc(project.video); }, [project.video]);
   useEffect(() => {
-    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) video.current.play().catch(() => {});
-  }, []);
+    if (src && !matchMedia('(prefers-reduced-motion: reduce)').matches) video.current.play().catch(() => {});
+  }, [src]);
 
   useEffect(() => {
     if (!playing) return;
@@ -29,7 +32,7 @@ function Movie({ project }) {
     <div className="movie">
       <video
         ref={video}
-        src={project.video}
+        src={src || undefined}
         poster={project.poster}
         width={1600}
         height={1000}
@@ -81,6 +84,10 @@ export default function Player({ win, position, total, onStep }) {
         <div className="col-side">
           <div className="lead">
             <h1>{p?.name || win.event}</h1>
+            <p className="headline">
+              <b>{win.rank === 1 && <i className="label" />}{win.awards[0]}{win.awards.length > 1 && <span className="more"> +{win.awards.length - 1}</span>}</b>
+              {p && win.event}
+            </p>
             {p?.tagline && <p className="tagline">{p.tagline}</p>}
             <p>{p?.summary || win.team.summary}</p>
           </div>
@@ -93,7 +100,7 @@ export default function Player({ win, position, total, onStep }) {
             {win.team && (
               <>
                 <dt>Links</dt>
-                <dd><a href={win.team.post} target="_blank" rel="noreferrer">Announcement</a></dd>
+                <dd className="links"><a href={win.team.post} target="_blank" rel="noreferrer">Announcement</a></dd>
               </>
             )}
             {p && (p.live || p.repo || p.announcement) && (
