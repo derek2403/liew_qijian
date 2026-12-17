@@ -1,4 +1,32 @@
 {
+  "payhack-2024": {
+    "name": "FinPet",
+    "tagline": "A savings planner styled as a pixel-art game, with a virtual cat and collectible furniture",
+    "summary": "FinPet turns personal budgeting into a pixel-art pet game. You set a savings goal and date, and the app works out the daily amount needed, checks it against your disposable income, and offers a strict or flexible plan. Reviewing the daily summary earns a wheel spin for furniture to place in the cat's room, and a progress page charts spending against savings. Account and income data come from sample JSON files in an Open Finance style, not a live bank connection.",
+    "highlights": [
+      "Savings planner offers a fixed daily amount or a flexible range of 20% either side of it",
+      "Reward wheel draws from 17 furniture items across five rarity tiers, from 50% common to 3% legendary",
+      "Room layout syncs through a Firestore real-time listener, and furniture moves by drag and drop",
+      "Cat chat uses OpenAI gpt-3.5-turbo with sample budget and spending figures (not shown in the clip)"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "Firebase Firestore",
+      "OpenAI API",
+      "react-dnd",
+      "Plotly",
+      "Tailwind CSS"
+    ],
+    "month": "2024-11",
+    "repo": "https://github.com/derek2403/payhack",
+    "video": "/demos/payhack-2024.mp4",
+    "poster": "/demos/payhack-2024.jpg",
+    "seconds": 39,
+    "caption": "A user links sample accounts, sets a RM 40,000 house goal, spins for a sofa, places it in the cat's room and opens the spending chart.",
+    "source": "local-run",
+    "note": "Uses sample spending figures and a local database."
+  },
   "ethkl-2024": {
     "name": "JustETH",
     "tagline": "Food ordering and review app that stores World ID-gated reviews on Scroll Sepolia",
