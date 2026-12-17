@@ -662,6 +662,34 @@
     "source": "local-run",
     "note": "The gallery and analytics show sample data."
   },
+  "apubcc-devmatch-2024": {
+    "name": "LEarn",
+    "tagline": "A pixel-art browser game that teaches saving and investing, with top-ups in Aptos APT",
+    "summary": "LEarn is a browser game about personal finance. Players walk a pixel-art town and visit a classroom lesson and quiz, a bank, a stock-trend choice, a car shop and a collection wall, all sharing one coin balance. It is a Next.js app with two Move contracts written for Aptos Devnet: a faucet that takes APT for top-ups and pays it out for withdrawals, while the app tracks the game coins, and an NFT collection that the car shop is coded to mint from. The NFT minting step is an unfinished prototype.",
+    "highlights": [
+      "Move faucet contract takes APT top-ups, pays withdrawals and multiplies bounty claims 1x to 10x at random",
+      "Bounty claims use Aptos fee-payer transactions, so a sponsor account covers the player's gas",
+      "A Move NFT collection contract tracks supply and mints per address; the car shop is coded to call its mint_nft function",
+      "A second app in the repo ports the game to MasChain's testnet API and includes a Solidity contract for Scroll"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "Move",
+      "Aptos TypeScript SDK",
+      "Aptos Wallet Adapter",
+      "Tailwind CSS",
+      "Solidity"
+    ],
+    "month": "2024-08",
+    "repo": "https://github.com/JingYuan0926/Devmatch",
+    "video": "/demos/apubcc-devmatch-2024.mp4",
+    "poster": "/demos/apubcc-devmatch-2024.jpg",
+    "seconds": 33,
+    "caption": "A player walks the pixel-art town, takes a saving lesson and quiz, earns 500 coins on a stock choice, then browses the car shop, collection wall and bank top-up screen.",
+    "source": "local-run",
+    "note": "The coins and cars are sample data. No transaction is made."
+  },
   "bridg3-2024": {
     "name": "LEarn",
     "tagline": "Pixel-art browser game that teaches saving money, with a car shop tied to Sui NFTs",
