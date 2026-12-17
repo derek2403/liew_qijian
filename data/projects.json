@@ -1,4 +1,33 @@
 {
+  "ethglobal-singapore-2024": {
+    "name": "Nearer",
+    "tagline": "Chat interface for managing several EVM wallets from one NEAR account",
+    "summary": "Using several EVM chains usually means handling a separate private key for each wallet. Nearer derives Ethereum, Polygon and Optimism testnet addresses from one NEAR account using NEAR Chain Signatures, where an MPC network signs the transactions. The user types a request such as 'Stake all my funds', and keyword matching, mostly in an agent written for Phala Network, opens the create, list, transfer, stake or merge screen.",
+    "highlights": [
+      "One NEAR account derives many EVM addresses by changing a path such as ethereum,1 or ethereum,2",
+      "The near-ca library gets MPC signatures and sends testnet transactions on Ethereum, Polygon and Optimism",
+      "A TypeScript agent built for Phala sorts chat requests by keyword, and the chat page opens the right screen",
+      "The landing page uses World ID device-level verification to let users into the chat"
+    ],
+    "stack": [
+      "Next.js",
+      "NEAR Chain Signatures (near-ca)",
+      "ethers.js",
+      "World ID (IDKit)",
+      "Phala agent (TypeScript)",
+      "Pyth price feeds",
+      "NextUI"
+    ],
+    "month": "2024-09",
+    "repo": "https://github.com/derek2403/NEARer",
+    "showcase": "https://ethglobal.com/showcase/nearer-bwbft",
+    "video": "/demos/ethglobal-singapore-2024.mp4",
+    "poster": "/demos/ethglobal-singapore-2024.jpg",
+    "seconds": 32,
+    "caption": "The World ID prompt opens, a chat request to stake all funds brings up staking options on three chains, and two Ethereum addresses are derived from one NEAR account.",
+    "source": "local-run",
+    "note": "Uses an empty testnet account."
+  },
   "bridg3-2024": {
     "name": "LEarn",
     "tagline": "Pixel-art browser game that teaches saving money, with a car shop tied to Sui NFTs",
