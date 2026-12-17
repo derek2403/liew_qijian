@@ -86,6 +86,36 @@
     "source": "live-deployment",
     "note": "Uses an empty test wallet, then verifies a real testnet deposit from September 2026."
   },
+  "ethglobal-tokyo-2026": {
+    "name": "Relay",
+    "tagline": "An API relay where people and AI agents use ENS names instead of API keys",
+    "summary": "Companies that give staff and AI agents API access usually end up sharing provider keys, which are hard to limit or withdraw. Relay keeps the keys on one server and gives each person, agent and subagent an ENS name whose on-chain records say which APIs it may use, how much it may spend and until when. On each call the relay checks the caller's signed token and every name above it on ENSv2 (Sepolia), then adds the real key and forwards the request.",
+    "highlights": [
+      "Checks every ENS level above the caller, so a name cannot exceed the limits of the names above it",
+      "Callers sign short tokens with their own key; the relay recovers the signer and checks it still owns the name",
+      "Reserves spend on calls still in flight, so parallel requests count against a name's budget",
+      "Ships a relay CLI that installs from the relay itself and starts Codex under an ENS name"
+    ],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "viem",
+      "wagmi / RainbowKit",
+      "ENSv2 on Sepolia",
+      "Solidity (Foundry)"
+    ],
+    "month": "2026-09",
+    "repo": "https://github.com/derek2403/relay",
+    "live": "https://relay.derek2403.win",
+    "showcase": "https://ethglobal.com/showcase/relay-abxnx",
+    "video": "/demos/ethglobal-tokyo-2026.mp4",
+    "poster": "/demos/ethglobal-tokyo-2026.jpg",
+    "seconds": 33,
+    "caption": "The admin portal shows a company's ENS name tree read from Sepolia, and opens the API limits of a department, two teams and two people.",
+    "source": "local-run",
+    "note": "The names and limits are read from ENS on Sepolia."
+  },
   "codex-hackathon-2026": {
     "name": "Scam Guard",
     "tagline": "A bank-transfer prototype that pauses risky payments for a trusted contact to review",
