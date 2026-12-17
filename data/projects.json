@@ -1,4 +1,33 @@
 {
+  "muba-2026": {
+    "name": "Puffer",
+    "tagline": "A Sui testnet wallet for AI agents that sends risky payments to a Ledger for approval",
+    "summary": "An AI agent with full signing power can be tricked into sending funds to the wrong place. Puffer gives the agent a small set of MCP tools for transfers and swaps, simulates each transaction on Sui testnet, and checks the result against spending limits and approved addresses set by a person. Over-budget or failing transactions are blocked, and other flagged ones move to a second multisig address that the server cannot sign for alone, so a Ledger signature is needed.",
+    "highlights": [
+      "Two Sui multisig addresses: 1-of-2 for routine spending, and a threshold-2 one the server cannot meet alone",
+      "Policy rules read simulated balance changes and object transfers, not the agent's own description",
+      "Blocks transfers of permission objects such as a TreasuryCap, which balance checks alone would miss",
+      "AI reviews through Gonka can only add caution: the gate applies the fixed policy rules first"
+    ],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Sui SDK",
+      "MCP SDK",
+      "DeepBook v3",
+      "Ledger WebHID",
+      "Gonka AI Router"
+    ],
+    "month": "2026-09",
+    "repo": "https://github.com/lapsapthong-16/muba2026",
+    "live": "https://muba2026-five.vercel.app",
+    "video": "/demos/muba-2026.mp4",
+    "poster": "/demos/muba-2026.jpg",
+    "seconds": 38,
+    "caption": "A person sets spending limits and an approved address in Puffer, then a terminal reads them back over MCP and runs the project's policy tests.",
+    "source": "local-run",
+    "note": "Uses unfunded testnet wallets, with a test key standing in for the Ledger."
+  },
   "codex-hackathon-2026": {
     "name": "Scam Guard",
     "tagline": "A bank-transfer prototype that pauses risky payments for a trusted contact to review",
