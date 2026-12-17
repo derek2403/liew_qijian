@@ -274,9 +274,9 @@ img { image-rendering: pixelated; }
 .controller input::-moz-range-track { height: 6px; background: #888; border: 1px solid #222; box-shadow: inset 1px 1px 0 #555, 1px 1px 0 #fff; }
 .controller input::-webkit-slider-thumb { appearance: none; width: 12px; height: 16px; margin-top: -5px; border: 1px solid #222; border-radius: 0; background: var(--iris); box-shadow: inset 1px 1px 0 var(--lilac), inset -1px -1px 0 #6a6ab8; }
 .controller input::-moz-range-thumb { width: 10px; height: 14px; border: 1px solid #222; border-radius: 0; background: var(--iris); box-shadow: inset 1px 1px 0 var(--lilac), inset -1px -1px 0 #6a6ab8; }
-.lead h1 { font: 40px/42px var(--ui); overflow-wrap: anywhere; }
+.lead h1 { margin-bottom: 4px; font: 40px/42px var(--ui); overflow-wrap: anywhere; }
 .lead p { max-width: 600px; }
-.tagline { margin: 4px 0 10px; color: var(--muted); }
+.tagline { margin-bottom: 10px; color: var(--muted); }
 .built h3 { margin: 14px 0 5px; font: 20px/24px var(--ui); }
 .built ul { padding-left: 16px; list-style: square; }
 .built li { margin-bottom: 3px; max-width: 660px; }

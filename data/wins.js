@@ -52,10 +52,25 @@ const entries = [
   ['um-dsdr-2024', 'UM DSDR', 2024, 5, ['Consolation award'], null],
 ];
 
+// Wins with no public project show the team and link to the organiser's announcement instead.
+const teams = {
+  'devquest-2025': {
+    name: 'HokkienMeeIsRed',
+    summary: 'Reached the top 10 as team HokkienMeeIsRed from TAR UMT.',
+    post: 'https://www.facebook.com/photo/?fbid=1292660682664400&set=a.608133564450452',
+  },
+  'um-dsdr-2024': {
+    name: 'InsideInnovators',
+    summary:
+      'One of ten consolation prize winners, as team InsideInnovators, at the Data Science Digital Race. The three-day contest, run by the Universiti Malaya Data Analytics Club, covered mathematics, programming, machine learning and data analysis.',
+    post: 'https://www.linkedin.com/posts/datasciencedigitalrace-dsdr2024-um-ugcPost-7238510316190363648-EFLb/',
+  },
+};
+
 export const wins = entries.map(([slug, event, year, rank, awards, key = slug, ownMonth], order) => {
   const project = (key && projects[key]) || null;
   const month = ownMonth || (key === slug && project?.month ? Number(project.month.slice(5)) : null);
-  return { slug, event, year, month, rank, awards, order, project };
+  return { slug, event, year, month, rank, awards, order, project, team: teams[slug] || null };
 });
 
 export const winBySlug = Object.fromEntries(wins.map((w) => [w.slug, w]));

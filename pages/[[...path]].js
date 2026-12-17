@@ -13,7 +13,7 @@ export default function Page() {
 
   const title = win ? `${p?.name || win.event}, ${win.awards[0]} at ${win.event} | Liew Qi Jian` : 'Liew Qi Jian | Software builder';
   const description = win
-    ? p?.summary || `${win.awards.join(', ')} at ${win.event}, ${win.year}.`
+    ? p?.summary || win.team.summary
     : `Computer Science student and software builder in Malaysia. ${wins.length} hackathon wins and ${awardCount} award placements, with recorded demos.`;
   const url = SITE_URL + (win ? `/wins/${slug}` : '');
 

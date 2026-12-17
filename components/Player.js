@@ -77,7 +77,7 @@ export default function Player({ win, position, total, onStep }) {
           <div className="lead">
             <h1>{p?.name || win.event}</h1>
             {p?.tagline && <p className="tagline">{p.tagline}</p>}
-            {p?.summary ? <p>{p.summary}</p> : <p>There is no demo for this one, only the result.</p>}
+            <p>{p?.summary || win.team.summary}</p>
           </div>
           <dl className="facts">
             <dt>Result</dt>
@@ -85,6 +85,12 @@ export default function Player({ win, position, total, onStep }) {
             <dt>Hackathon</dt>
             <dd>{win.event}, {when(win)}</dd>
             {p?.stack?.length > 0 && (<><dt>Built with</dt><dd>{p.stack.join(', ')}</dd></>)}
+            {win.team && (
+              <>
+                <dt>Links</dt>
+                <dd><a href={win.team.post} target="_blank" rel="noreferrer">Announcement</a></dd>
+              </>
+            )}
             {(p?.live || p?.repo || p?.showcase) && (
               <>
                 <dt>Links</dt>
