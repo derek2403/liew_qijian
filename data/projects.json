@@ -1,4 +1,33 @@
 {
+  "bnb-bangkok-2026": {
+    "name": "MORE",
+    "tagline": "Splits a tokenized stock into a stock-backed dollar and a 2x token with no liquidation",
+    "summary": "Leverage on stocks normally means borrowing, and borrowing means a position can be liquidated when the market gaps. MORE deposits a tokenized stock into a pool and issues two tokens against it: sUSD, a dollar claim on the pool, and xSTOCK, which holds the rest at about 2x leverage with no loan to liquidate. When leverage leaves its set range, the pool contract swaps between stock and USDC to bring it back, using Atlas prices and risk limits derived from CoinMarketCap data on BSC testnet.",
+    "highlights": [
+      "LeveragePool.sol mints and redeems both tokens, and rebalance() swaps stock and USDC to correct leverage",
+      "RiskOracle.sol applies an AI agent's tighter limits at once; looser ones wait and a guardian can veto them",
+      "A Transparency page component re-hashes raw CoinMarketCap responses in the browser to check the on-chain hash",
+      "Foundry tests cover the pool, rebalance zones, risk oracle and stability pool, plus an invariant suite"
+    ],
+    "stack": [
+      "Solidity",
+      "Foundry",
+      "Next.js",
+      "TypeScript",
+      "wagmi / viem",
+      "Fastify",
+      "Anthropic SDK"
+    ],
+    "month": "2026-11",
+    "repo": "https://github.com/derek2403/bnb26",
+    "live": "https://bnb26.vercel.app",
+    "video": "/demos/bnb-bangkok-2026.mp4",
+    "poster": "/demos/bnb-bangkok-2026.jpg",
+    "seconds": 33,
+    "caption": "The live site's market list, the NVDA pool's risk limits, then a simulated Apple market where test stock is turned into xAAPL and sUSD.",
+    "source": "live-deployment",
+    "note": "The Apple market shown is the app's built-in simulation."
+  },
   "muba-2026": {
     "name": "Puffer",
     "tagline": "A Sui testnet wallet for AI agents that sends risky payments to a Ledger for approval",
