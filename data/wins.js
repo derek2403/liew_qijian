@@ -15,10 +15,10 @@ const entries = [
   ['superteam-worldcup-2026', 'Superteam Malaysia World Cup Hackathon', 2026, 3, ['3rd place']],
   ['ethglobal-new-york-2026', 'ETHGlobal New York', 2026, 1, ['1st place, Arc', '1st place, Hedera', '2nd place, World']],
   ['monad-blitz-nyc-2026', 'Monad Blitz NYC', 2026, 3, ['3rd place']],
+  ['solana-network-state-2026', 'Solana Network State Spring', 2026, 5, ['Honorable Mention'], 'soda', 5],
   ['ethglobal-cannes-2026', 'ETHGlobal Cannes', 2026, 1, ['1st place, World', '1st place, Hedera', '2nd place, 0G', 'Top 10 finalist']],
   ['ethcc-0g-2026', 'ETHCC 0G Zero Coding', 2026, 1, ['Champion']],
   ['hedera-apex-2026', 'Hedera Hello Future Apex', 2026, 1, ['1st place, OpenClaw track']],
-  ['solana-network-state-2026', 'Solana Network State Spring', 2026, 5, ['Honorable Mention'], 'soda'],
   ['ethdenver-2026', 'ETHDenver', 2026, 1, ['1st place, 0G iNFT', '2nd place, Hedera SDK', 'Canton DevTools winner']],
   ['hackmoney-2026', 'ETHGlobal HackMoney', 2026, 4, ['ENS prize pool winner']],
   ['first-movers-vietnam-2026', 'First Movers Sprint Vietnam', 2026, 1, ['1st place, DeFi']],
@@ -28,7 +28,7 @@ const entries = [
   ['token2049-singapore-2025', 'Token2049 Singapore', 2025, 1, ['1st place, Celo', 'Top 5 finalist']],
   ['ethglobal-new-delhi-2025', 'ETHGlobal New Delhi', 2025, 1, ['1st place, Flow', 'Best Overall Project, Hedera']],
   ['ethtokyo-2025', 'ETHTokyo', 2025, 1, ['AI track champion', 'Finalist']],
-  ['devquest-2025', 'DevQuest', 2025, 4, ['Top 10 finalist'], null],
+  ['devquest-2025', 'DevQuest', 2025, 4, ['Top 10 finalist'], null, 8],
   ['iota-malaysia-2025', 'IOTA Malaysia Hackathon', 2025, 5, ['6th–10th place']],
   ['imaginehack-2025', 'ImagineHack', 2025, 1, ['Champion']],
   ['easya-ripple-singapore-2025', 'EasyA x Ripple Singapore', 2025, 2, ['2nd place']],
@@ -47,10 +47,10 @@ const entries = [
   ['apubcc-buildstation-2024', 'APUBCC Buildstation', 2024, 2, ['2nd place']],
   ['apubcc-devmatch-2024', 'APUBCC DevMatch', 2024, 1, ['Aptos champion']],
   ['monash-hackfest-2024', 'Monash Hackfest', 2024, 5, ['9th place']],
+  ['um-dsdr-2024', 'UM DSDR', 2024, 5, ['Consolation award'], null, 8],
   ['bridg3-2024', 'Bridg3 Hackathon', 2024, 3, ['3rd place, Sui']],
   ['hackinsan-2024', 'Hackinsan', 2024, 1, ['Champion']],
   ['tarumt-international-2024', 'TARUMT International Hackathon', 2024, 5, ['Top 8']],
-  ['um-dsdr-2024', 'UM DSDR', 2024, 5, ['Consolation award'], null],
 ];
 
 // Wins with no public project show the team and link to the organiser's announcement instead.
