@@ -519,6 +519,34 @@
     "source": "local-run",
     "note": "The AI-driven behaviour is not running in this clip."
   },
+  "uitm-mini-hackathon-2025": {
+    "name": "AI NFT Minter",
+    "tagline": "Web app that turns a text prompt into an image and mints it as a Solana NFT",
+    "summary": "AI NFT Minter is a single-page web app for making an NFT without preparing artwork first. You connect a Solana wallet, describe an image, and the app requests it from OpenAI's DALL-E 3. A second button is coded to upload the NFT metadata through Bundlr and mint it to your wallet on Solana devnet with Metaplex.",
+    "highlights": [
+      "Requests 1024x1024 images from DALL-E 3 through the OpenAI JavaScript SDK",
+      "Uses Metaplex to create the NFT on Solana devnet with a 5% creator royalty",
+      "Uploads NFT metadata, including the prompt text, through Bundlr's devnet storage",
+      "Runs entirely in the browser: the connected wallet signs, with no custom backend"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "Solana web3.js",
+      "Solana Wallet Adapter",
+      "Metaplex JS SDK",
+      "OpenAI DALL-E 3"
+    ],
+    "month": "2025-01",
+    "repo": "https://github.com/JingYuan0926/solananft",
+    "video": "/demos/uitm-mini-hackathon-2025.mp4",
+    "poster": "/demos/uitm-mini-hackathon-2025.jpg",
+    "seconds": 21,
+    "caption": "A visitor connects a Solana wallet, types an image prompt, hovers over the Generate Image button and opens the wallet menu. Shows the interface only. No image is generated or minted.",
+    "source": "local-run",
+    "note": "Shows the interface only. No image is generated or minted."
+  },
   "payhack-2024": {
     "name": "FinPet",
     "tagline": "A savings planner styled as a pixel-art game, with a virtual cat and collectible furniture",
