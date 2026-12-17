@@ -96,13 +96,14 @@ export default function Player({ win, position, total, onStep }) {
                 <dd><a href={win.team.post} target="_blank" rel="noreferrer">Announcement</a></dd>
               </>
             )}
-            {(p?.live || p?.repo || p?.showcase) && (
+            {p && (p.live || p.repo || p.showcase || p.announcement) && (
               <>
                 <dt>Links</dt>
                 <dd className="links">
                   {p.live && <a href={p.live} target="_blank" rel="noreferrer">Live site</a>}
                   {p.repo && <a href={p.repo} target="_blank" rel="noreferrer">Source code</a>}
                   {p.showcase && <a href={p.showcase} target="_blank" rel="noreferrer">Event showcase</a>}
+                  {p.announcement && <a href={p.announcement} target="_blank" rel="noreferrer">Announcement</a>}
                 </dd>
               </>
             )}
