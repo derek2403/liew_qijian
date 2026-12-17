@@ -519,6 +519,34 @@
     "source": "local-run",
     "note": "The AI-driven behaviour is not running in this clip."
   },
+  "eigen-games-2025": {
+    "name": "ML Training Assistant",
+    "tagline": "Prototype form and chat UI for asking an AI agent to train models on rented GPUs",
+    "summary": "Training a model usually means finding a dataset, writing scripts and arranging GPU time. This prototype adds a training form and an ML training tool to Hyperbolic's open-source AgentKit template, whose agent has tools to list, rent and SSH into GPU machines. The form turns a Kaggle dataset, target column, model type and GPU count into a written training request; the training step itself is unfinished in the public repo.",
+    "highlights": [
+      "Gradio form collects a Kaggle URL, target column, one of 9 regression model types and 0 to 8 GPUs",
+      "Adds a train_ml_model tool, registered in both the chat agent and the voice agent",
+      "Chat agent is a LangGraph ReAct agent running on Claude 3.5 Sonnet",
+      "Built on Hyperbolic's AgentKit template, which supplies the GPU rental, SSH and wallet tools"
+    ],
+    "stack": [
+      "Python",
+      "Gradio",
+      "LangGraph",
+      "LangChain",
+      "Claude 3.5 Sonnet",
+      "Coinbase AgentKit",
+      "Hyperbolic API"
+    ],
+    "month": "2025-02",
+    "repo": "https://github.com/derek2403/Hyperbolic-AgentKit",
+    "video": "/demos/eigen-games-2025.mp4",
+    "poster": "/demos/eigen-games-2025.jpg",
+    "seconds": 26,
+    "caption": "A user enters a Kaggle housing dataset, picks XGBoost and 4 GPUs, and the app writes out the training request, followed by a look at the chat tab. Shows the interface only. No model is trained.",
+    "source": "local-run",
+    "note": "Shows the interface only. No model is trained."
+  },
   "uitm-mini-hackathon-2025": {
     "name": "AI NFT Minter",
     "tagline": "Web app that turns a text prompt into an image and mints it as a Solana NFT",
