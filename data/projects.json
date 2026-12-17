@@ -690,6 +690,35 @@
     "source": "local-run",
     "note": "The coins and cars are sample data. No transaction is made."
   },
+  "monash-hackfest-2024": {
+    "name": "223",
+    "tagline": "Chat assistant that explains a SOL to ETH swap and opens the swap form below its answer",
+    "summary": "Swapping tokens between Solana and Ethereum usually means juggling two wallets and several steps. In 223 a user types a question such as \"How can I swap SOL to ETH?\", gets short AI-written steps, and a swap form with both wallet buttons appears under the answer. The hackathon prototype is coded to send a small fixed test transfer on Solana devnet and then a separate fixed test payout on Ethereum Sepolia, whatever amount is typed. A separate chat window answers general crypto questions.",
+    "highlights": [
+      "Two Next.js API routes call OpenAI: gpt-3.5-turbo for swap steps, gpt-4o for the general chat window",
+      "One page connects a Solana wallet (Phantom, Solflare) and an Ethereum wallet (MetaMask, Coinbase via thirdweb)",
+      "Swap code sends 0.001 SOL on devnet, then pays 0.001 ETH on Sepolia from a team-held wallet",
+      "The landing page has an animated three.js scene; the swap page draws its moving background on a canvas"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "OpenAI API",
+      "Solana web3.js",
+      "thirdweb",
+      "ethers.js",
+      "three.js"
+    ],
+    "month": "2024-08",
+    "repo": "https://github.com/JingYuan0926/Hackfest",
+    "showcase": "https://devfolio.co/projects/-4c2d",
+    "video": "/demos/monash-hackfest-2024.mp4",
+    "poster": "/demos/monash-hackfest-2024.jpg",
+    "seconds": 32,
+    "caption": "A user asks how to swap SOL to ETH, enters 2.5 SOL in the form that appears, opens the wallet picker, then asks the chat window about slippage (AI replies come from a local model standing in for OpenAI).",
+    "source": "local-run",
+    "note": "A small local AI model stands in for OpenAI, and the exchange rate is sample data."
+  },
   "bridg3-2024": {
     "name": "LEarn",
     "tagline": "Pixel-art browser game that teaches saving money, with a car shop tied to Sui NFTs",
