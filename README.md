@@ -10,15 +10,16 @@ npm run build
 
 ## Deploying
 
-The site runs at https://derek2403.win as a Docker Compose project behind Traefik and a Cloudflare Tunnel. It stores nothing, so there is nothing to back up: this repository is the whole site. To update it, on the server:
+The site runs at https://derek2403.win as a Docker Compose project behind Traefik and a Cloudflare Tunnel. It stores nothing, so there is nothing to back up: this repository is the whole site. `.env` on the server holds only `APP_DOMAIN`.
+
+**Push to `main` and it goes live within about two minutes.** Cron on the server runs [scripts/deploy.sh](scripts/deploy.sh) every minute. A build that fails leaves the running site alone, and a version that does not start is replaced by the previous one.
 
 ```bash
-cd /srv/projects/portfolio
-git pull
-docker compose up -d --build
+tail /mnt/Storage1/app-data/portfolio/deploy/deploy.log    # what happened
+/srv/projects/portfolio/scripts/deploy.sh --force          # deploy again now
 ```
 
-To roll back, `git checkout <commit>` and run the last command again. `.env` holds only `APP_DOMAIN`.
+To undo a change, run `git revert <commit>` and push. The server always matches `main`, so edits made there are overwritten.
 
 ## Adding a win
 
