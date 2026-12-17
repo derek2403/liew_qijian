@@ -241,15 +241,19 @@ img { image-rendering: pixelated; }
 /* Player */
 .win-player .win-body { container-type: inline-size; }
 .player { flex: 1; min-height: 0; overflow: auto; background: #fff; }
-.player > :not(.movie) { padding: 0 20px; }
-.player > .lead { padding-top: 16px; }
-.player > .facts { padding-bottom: 20px; }
+.player { display: flex; flex-direction: column; }
+/* Narrow: one column, reading movie, summary, details, build notes. The columns only exist when there is room. */
+.col-main, .col-side { display: contents; }
+.player :is(.lead, .built, .facts) { padding: 0 20px; }
+.player .lead { order: 1; padding-top: 16px; }
+.player .facts { order: 1; }
+.player .built { order: 2; padding-bottom: 20px; }
+.movie { flex: none; }
 @container (min-width: 820px) {
-  .player:not(.no-movie) { display: grid; grid-template: 'movie lead' auto 'movie facts' 1fr 'built facts' auto / minmax(0, 1fr) 336px; align-content: start; }
-  .player:not(.no-movie) .movie { grid-area: movie; align-self: start; border-right: 1px solid #333; }
-  .player:not(.no-movie) .lead { grid-area: lead; }
-  .player:not(.no-movie) .built { grid-area: built; padding-bottom: 20px; }
-  .player:not(.no-movie) .facts { grid-area: facts; }
+  .player:not(.no-movie) { flex-direction: row; align-items: flex-start; }
+  .player:not(.no-movie) .col-main { display: block; flex: 1; min-width: 0; padding-bottom: 20px; }
+  .player:not(.no-movie) .col-side { display: block; flex: 0 0 336px; padding-bottom: 20px; }
+  .player:not(.no-movie) .movie { border-right: 1px solid #333; }
 }
 .movie { background: #000; border-bottom: 1px solid #333; }
 .movie video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: contain; background: #000; }

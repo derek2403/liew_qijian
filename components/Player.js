@@ -71,36 +71,40 @@ export default function Player({ win, position, total, onStep }) {
   return (
     <>
       <div className={`player${p?.video ? '' : ' no-movie'}`} ref={scroller}>
-        {p?.video && <Movie key={win.slug} project={p} />}
-        <div className="lead">
-          <h1>{p?.name || win.event}</h1>
-          {p?.tagline && <p className="tagline">{p.tagline}</p>}
-          {p?.summary ? <p>{p.summary}</p> : <p>This project has no public repository, so there is no demo to show here.</p>}
-        </div>
-        {p?.highlights?.length > 0 && (
-          <div className="built">
-            <h3>How it’s built</h3>
-            <ul>{p.highlights.map((h) => <li key={h}>{h}</li>)}</ul>
-          </div>
-        )}
-        <dl className="facts">
-          <dt>Result</dt>
-          <dd>{win.awards.map((a) => <div key={a}>{/^1st|champion|best overall/i.test(a) && <i className="label" />}{a}</div>)}</dd>
-          <dt>Hackathon</dt>
-          <dd>{win.event}, {when(win)}</dd>
-          {p?.stack?.length > 0 && (<><dt>Built with</dt><dd>{p.stack.join(', ')}</dd></>)}
-          {(p?.live || p?.repo || p?.showcase) && (
-            <>
-              <dt>Links</dt>
-              <dd className="links">
-                {p.live && <a href={p.live} target="_blank" rel="noreferrer">Live site</a>}
-                {p.repo && <a href={p.repo} target="_blank" rel="noreferrer">Source code</a>}
-                {p.showcase && <a href={p.showcase} target="_blank" rel="noreferrer">Event showcase</a>}
-              </dd>
-            </>
+        <div className="col-main">
+          {p?.video && <Movie key={win.slug} project={p} />}
+          {p?.highlights?.length > 0 && (
+            <div className="built">
+              <h3>How it’s built</h3>
+              <ul>{p.highlights.map((h) => <li key={h}>{h}</li>)}</ul>
+            </div>
           )}
-          {p?.video && (<><dt>Clip</dt><dd>{SOURCES[p.source]}.{p.note && ` ${p.note}`}</dd></>)}
-        </dl>
+        </div>
+        <div className="col-side">
+          <div className="lead">
+            <h1>{p?.name || win.event}</h1>
+            {p?.tagline && <p className="tagline">{p.tagline}</p>}
+            {p?.summary ? <p>{p.summary}</p> : <p>This project has no public repository, so there is no demo to show here.</p>}
+          </div>
+          <dl className="facts">
+            <dt>Result</dt>
+            <dd>{win.awards.map((a) => <div key={a}>{/^1st|champion|best overall/i.test(a) && <i className="label" />}{a}</div>)}</dd>
+            <dt>Hackathon</dt>
+            <dd>{win.event}, {when(win)}</dd>
+            {p?.stack?.length > 0 && (<><dt>Built with</dt><dd>{p.stack.join(', ')}</dd></>)}
+            {(p?.live || p?.repo || p?.showcase) && (
+              <>
+                <dt>Links</dt>
+                <dd className="links">
+                  {p.live && <a href={p.live} target="_blank" rel="noreferrer">Live site</a>}
+                  {p.repo && <a href={p.repo} target="_blank" rel="noreferrer">Source code</a>}
+                  {p.showcase && <a href={p.showcase} target="_blank" rel="noreferrer">Event showcase</a>}
+                </dd>
+              </>
+            )}
+            {p?.video && (<><dt>Clip</dt><dd>{SOURCES[p.source]}.{p.note && ` ${p.note}`}</dd></>)}
+          </dl>
+        </div>
       </div>
       <div className="pager">
         <button type="button" className="push" onClick={() => onStep(-1)}>Previous</button>
