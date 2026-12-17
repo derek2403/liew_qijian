@@ -10,9 +10,9 @@ export const contacts = [
 
 // Each entry is a title, then any points to list beneath it.
 export const now = [
-  ['Co-founder, SODA', 'Cross-chain ownership and signing on Solana'],
+  ['Co-founder, SODA'],
   ['Oasis Protocol Sentinel'],
-  ['Core Team, Claw Collective', 'Formerly OpenClaw KL'],
+  ['Core Team, Claw Collective (Formerly OpenClaw KL)'],
 ];
 
 export const before = [['Guild Lead, Superteam Malaysia'], ['Intern, ALPHV Technologies']];
