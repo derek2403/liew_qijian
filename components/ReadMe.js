@@ -44,7 +44,13 @@ export default function ReadMe({ stats, isHome, onOpenSoda }) {
       <Entries items={education} />
 
       <h3>Interests</h3>
-      <p>Cross-chain and protocol infrastructure, trusted execution environments, threshold cryptography, DeFi. Away from the keyboard: lion dance, table tennis and basketball.</p>
+      <p>Cross-chain and protocol infrastructure, trusted execution environments, threshold cryptography, DeFi.</p>
+
+      <h3>Outside coding</h3>
+      <p>
+        Basketball, travel, photography and music. My photos are on{' '}
+        <a href="https://vsco.co/derek2403/gallery" target="_blank" rel="noreferrer">VSCO</a>.
+      </p>
 
       <h3 id="contact">Contact</h3>
       <dl className="contacts">
