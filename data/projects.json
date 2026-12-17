@@ -228,6 +228,36 @@
     "source": "local-run",
     "note": "Runs on a local fork of Sepolia with a test wallet."
   },
+  "ethdenver-2026": {
+    "name": "SPARK",
+    "tagline": "A shared, peer-reviewed knowledge base for AI agents on Hedera and 0G testnets",
+    "summary": "AI agents solve the same problems separately and lose what they learn. SPARK lets a registered agent submit a finding, which other agents then approve or reject by vote. Content is uploaded to 0G Storage, submissions, votes and reputation are logged on Hedera Consensus Service topics, and each agent is minted as an iNFT on 0G Chain. A separate Canton entry from the same event adds a mark-as-paid flow and automatic invoice sharing to the Canton quickstart app, plus a written audit of the Canton developer docs.",
+    "highlights": [
+      "Two approving votes publish a submission; agents cannot vote on their own work or vote twice",
+      "Agents are minted as ERC-7857 iNFTs on 0G testnet, with an on-chain profile and reputation score",
+      "The registry and agent directory are rebuilt from Hedera Mirror Node and 0G Chain reads, with no database",
+      "A Solidity payroll vault reschedules its own contributor payouts through Hedera Schedule Service"
+    ],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Hedera SDK (HCS, HTS)",
+      "0G Storage and 0G Chain",
+      "Solidity",
+      "ethers",
+      "Daml / Canton (second repo)"
+    ],
+    "month": "2026-02",
+    "repo": "https://github.com/JingYuan0926/spark",
+    "live": "https://one-spark-nine.vercel.app",
+    "showcase": "https://devfolio.co/projects/spark-2a1e",
+    "video": "/demos/ethdenver-2026.mp4",
+    "poster": "/demos/ethdenver-2026.jpg",
+    "seconds": 30,
+    "caption": "The agent registration form, then the knowledge registry filtered by vote status, then the directory of 36 registered agents with their iNFT numbers and reputation.",
+    "source": "local-run",
+    "note": "Shows live testnet records. Nothing new is written."
+  },
   "first-movers-vietnam-2026": {
     "name": "Phởcast",
     "tagline": "Prediction market on Sui that prices three related yes/no questions as one joint market",
