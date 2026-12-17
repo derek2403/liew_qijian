@@ -56,6 +56,34 @@
     "source": "local-run",
     "note": "Uses an empty test wallet, then reads a swap completed earlier on devnet."
   },
+  "nvidia-dgx-spark-2026": {
+    "name": "Sentry",
+    "tagline": "Home camera monitor that spots falls with a local vision model and phones a contact",
+    "summary": "Home cameras record falls and other emergencies, but usually nobody is watching when they happen. Sentry sends video frames to a vision-language model on a local machine and raises an alert only when several frames over a few seconds agree. It can then phone a chosen emergency contact through Twilio, explain what it saw, and place a second call only if that person says yes.",
+    "highlights": [
+      "Samples frames at most every 0.5 s and sends the next one only after the model has answered",
+      "Confirms an emergency only after at least 2 flagged frames spanning 2 seconds or more",
+      "Uses a JSON schema to get structured verdicts: emergency type, posture, on-floor and confidence",
+      "Twilio call takes a spoken or keypad yes/no before any second call; callback signatures are checked"
+    ],
+    "stack": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "NVIDIA Nemotron (vLLM API)",
+      "Python",
+      "Flask",
+      "Twilio"
+    ],
+    "month": "2026-10",
+    "repo": "https://github.com/derek2403/sentry",
+    "video": "/demos/nvidia-dgx-spark-2026.mp4",
+    "poster": "/demos/nvidia-dgx-spark-2026.jpg",
+    "seconds": 23,
+    "caption": "Sentry watches a sample animated clip of an elderly man falling, confirms the fall across several frames and raises an alert; this local run uses a small Qwen vision model in place of Nemotron.",
+    "source": "local-run",
+    "note": "Watches the project's sample cartoon, with a small local vision model in place of Nemotron."
+  },
   "muba-2026": {
     "name": "Puffer",
     "tagline": "A Sui testnet wallet for AI agents that sends risky payments to a Ledger for approval",
