@@ -1,36 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Derek Liew's portfolio
 
-## Getting Started
-
-First, run the development server:
+A late-1990s Mac desktop holding every hackathon win, each with a recorded demo.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Adding a win
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Add a line to the top of `entries` in [data/wins.js](data/wins.js): slug, event, year, rank and awards. The totals, sorting and page at `/wins/<slug>` follow from it.
+2. Add an entry with the same slug to [data/projects.json](data/projects.json).
+3. Put the clip and its poster in `public/demos/` as `<slug>.mp4` and `<slug>.jpg`. Clips are 1600x1000 H.264 with no audio, ideally under 3 MB:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+   ```bash
+   ffmpeg -i input.mov -vf "fps=30,scale=1600:1000:force_original_aspect_ratio=decrease,pad=1600:1000:-1:-1,format=yuv420p" \
+     -c:v libx264 -preset slow -crf 27 -an -movflags +faststart public/demos/<slug>.mp4
+   ffmpeg -ss 8 -i public/demos/<slug>.mp4 -frames:v 1 -vf scale=960:-2 -q:v 4 public/demos/<slug>.jpg
+   ```
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Text about Derek lives in [data/profile.js](data/profile.js) and [components/ReadMe.js](components/ReadMe.js). The two bitmap typefaces, Corgi and Corgi Text, are original and built by [tools/build-fonts.py](tools/build-fonts.py).
