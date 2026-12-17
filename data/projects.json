@@ -1,1 +1,28 @@
-{}
+{
+  "tarumt-international-2024": {
+    "name": "Insight Innovators",
+    "tagline": "Flask app that flags sensitive data in text and encrypts it with AES-256",
+    "summary": "A web app that shows how personal data leaks and how encryption protects it. Users paste text, and the app checks it for items such as card numbers and emails, flags possible HIPAA, PCI DSS, GDPR or CCPA issues, and returns an encrypted copy they can decrypt on another page. Three demos apply the idea to chat, banking and patient records.",
+    "highlights": [
+      "Encrypts text with AES-256 in CBC mode, using a new random IV for every message",
+      "Checks text against 20 regex patterns, including emails, ID numbers and IP addresses",
+      "Flags possible HIPAA, PCI DSS, GDPR and CCPA issues using keyword and card-number rules",
+      "Healthcare demo encrypts a patient's email, phone and medical notes before storing them in memory"
+    ],
+    "stack": [
+      "Python",
+      "Flask",
+      "PyCryptodome",
+      "JavaScript",
+      "HTML/CSS"
+    ],
+    "month": "2024-05",
+    "repo": "https://github.com/derek2403/Cybersecurity-Encryption-Decryption-Project",
+    "video": "/demos/tarumt-international-2024.mp4",
+    "poster": "/demos/tarumt-international-2024.jpg",
+    "seconds": 33,
+    "caption": "A chat message reaches the server first as plain text and then encrypted, and a patient note is flagged, encrypted and decrypted back to the original.",
+    "source": "local-run",
+    "note": "The card number and email are test values."
+  }
+}
