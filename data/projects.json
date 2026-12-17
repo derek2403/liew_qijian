@@ -28,6 +28,35 @@
     "source": "local-run",
     "note": "The memory shown is sample text. The AI chat is not run."
   },
+  "ethglobal-taipei-2025": {
+    "name": "Memest Cutest Platform",
+    "tagline": "A 3D room where you place apps as characters and describe automations in plain English",
+    "summary": "Moving between wallets, swap sites, Gmail and Google Sheets means many tabs and logins. Memest Cutest Platform puts them in one 3D room: you drag in services such as MetaMask (a fox) or 1inch (a unicorn), then type a workflow in plain English. Claude turns the sentence into ordered steps, and an Express server handles email approvals, contract events, spreadsheet records and 1inch cross-chain swaps.",
+    "highlights": [
+      "Claude 3.7 Sonnet turns a typed sentence into a JSON list of services and the actions between them",
+      "1inch Fusion+ script swaps USDC from Arbitrum to Base and streams its logs to the browser",
+      "Transfers wait for approval through an emailed link before the server executes them",
+      "Server endpoint produces Intel TDX attestation quotes through Phala's dstack SDK"
+    ],
+    "stack": [
+      "Next.js",
+      "Three.js",
+      "Claude API",
+      "1inch Fusion+ SDK",
+      "Express",
+      "ethers.js",
+      "Phala dstack SDK"
+    ],
+    "month": "2025-04",
+    "repo": "https://github.com/derek2403/memest-cutest-platform",
+    "showcase": "https://ethglobal.com/showcase/memestcutestplatform-pbgyj",
+    "video": "/demos/ethglobal-taipei-2025.mp4",
+    "poster": "/demos/ethglobal-taipei-2025.jpg",
+    "seconds": 30,
+    "caption": "A visitor drags Gmail, Google Sheets, 1inch, Polygon and MetaMask into a 3D room, a character walks between them, and the workflow assistant fills in example requests.",
+    "source": "local-run",
+    "note": "The workflow text is an example and is not executed."
+  },
   "ethglobal-trifecta-2025": {
     "name": "TeeTee",
     "tagline": "Runs one language model split across two secure enclaves, paid for with on-chain tokens",
