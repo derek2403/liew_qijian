@@ -28,6 +28,34 @@
     "source": "local-run",
     "note": "Uses an empty testnet account."
   },
+  "apubcc-buildstation-2024": {
+    "name": "onlyBlinks",
+    "tagline": "Web app that turns a text prompt into a Solana Blink, a shareable transaction link",
+    "summary": "Solana Blinks are links that show a transaction as a card with buttons, and making one normally means writing an API endpoint by hand. onlyBlinks takes a plain-English description, has GPT-4o write the title and description, adds a standard support button, and generates a Solana Actions endpoint for the connected wallet. The user gets a link to copy and a live preview of the card, plus a gallery page of Blinks.",
+    "highlights": [
+      "GPT-4o output is parsed into fields and written to disk as a new Next.js API route per wallet address",
+      "Each generated route is also registered in actions.json, the file that maps Solana Actions URLs",
+      "The Blink button calls an endpoint that builds an unsigned 0.01 SOL devnet transfer for the wallet to sign",
+      "Blinks render in the app with Dialect's Blinks SDK, for both local and third-party Actions"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "Solana web3.js",
+      "Solana Actions",
+      "Dialect Blinks SDK",
+      "OpenAI API",
+      "Recharts"
+    ],
+    "month": "2024-09",
+    "repo": "https://github.com/derek2403/Solana-AI-Blink-Platform",
+    "video": "/demos/apubcc-buildstation-2024.mp4",
+    "poster": "/demos/apubcc-buildstation-2024.jpg",
+    "seconds": 34,
+    "caption": "The landing page scrolls to the onlyBlinks title, a prompt is typed into the Blink creator, then the gallery shows three Blinks and a sample donation analytics panel.",
+    "source": "local-run",
+    "note": "The gallery and analytics show sample data."
+  },
   "bridg3-2024": {
     "name": "LEarn",
     "tagline": "Pixel-art browser game that teaches saving money, with a car shop tied to Sui NFTs",
