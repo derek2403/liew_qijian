@@ -17,7 +17,6 @@ const Light = ({ kind, label, ...props }) => (
   </button>
 );
 
-const isStacked = () => window.matchMedia('(max-width: 899px)').matches;
 const MIN_W = 320;
 const MIN_H = 200;
 
@@ -27,7 +26,7 @@ function Window({ id, title, active, win, onFocus, onClose, onChange, status, ch
 
   // Moves and resizes write straight to the element and commit once, on release.
   const track = (e, apply) => {
-    if (e.button !== 0 || isStacked()) return;
+    if (e.button !== 0) return;
     const el = ref.current;
     const area = el.parentElement.getBoundingClientRect();
     const b = el.getBoundingClientRect();
@@ -77,7 +76,7 @@ function Window({ id, title, active, win, onFocus, onClose, onChange, status, ch
       onPointerDownCapture={() => !active && onFocus(id)}
       onFocusCapture={() => !active && onFocus(id)}
     >
-      <header className="titlebar" onPointerDown={drag} onDoubleClick={(e) => !e.target.closest('button') && !isStacked() && onChange(id, { shaded: !win.shaded })}>
+      <header className="titlebar" onPointerDown={drag} onDoubleClick={(e) => !e.target.closest('button') && onChange(id, { shaded: !win.shaded })}>
         <div className="tb-left">
           <div className="lights">
             <Light kind="close" label={`Close ${title}`} onClick={() => onClose(id)} />

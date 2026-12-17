@@ -80,7 +80,6 @@ export default function Desktop({ slug }) {
       const el = refs[id].current;
       if (!wasOpen) zoomOutline(source, el.getBoundingClientRect());
       el.focus({ preventScroll: true });
-      if (matchMedia('(max-width: 899px)').matches) el.scrollIntoView();
     });
   };
 
