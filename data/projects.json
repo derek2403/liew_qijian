@@ -200,6 +200,35 @@
     "source": "live-deployment",
     "note": "Shows agent votes saved from the hackathon. No new vote is run."
   },
+  "ethcc-0g-2026": {
+    "name": "Zero Training",
+    "tagline": "Federated image-model training in the browser, coordinated by a contract on 0G testnet",
+    "summary": "Training a shared model usually means handing your raw data to whoever runs the training. In Zero Training, participants label images and train a small classifier in their own browser, then send only the trained weights to 0G Storage and record the storage hash in a smart contract. A coordinator averages the submitted weights round by round, and the finished model is minted as an ERC-7857 token that anyone can load and run on the Use Model page.",
+    "highlights": [
+      "Trains a 128-unit classifier head on MobileNet V2 image features in the browser with TensorFlow.js",
+      "Averages participants' weights in proportion to how many images each trained on (FedAvg)",
+      "One Solidity contract handles tasks, registration, round submissions, metrics, rewards and ERC-7857 minting",
+      "Model weights are stored on 0G Storage; the contract keeps only each file's root hash"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "TensorFlow.js",
+      "Solidity",
+      "wagmi / RainbowKit",
+      "0G Storage SDK"
+    ],
+    "month": "2026-04",
+    "repo": "https://github.com/derek2403/0g",
+    "live": "https://0g-nine.vercel.app",
+    "video": "/demos/ethcc-0g-2026.mp4",
+    "poster": "/demos/ethcc-0g-2026.jpg",
+    "seconds": 28,
+    "caption": "A participant opens a task, registers, uploads 30 labelled animal photos, trains a classifier in the browser and sees the epoch log and its accuracy on those same photos.",
+    "source": "local-run",
+    "note": "Runs on a local fork of 0G testnet. The training is real."
+  },
   "hedera-apex-2026": {
     "name": "SPARK",
     "tagline": "A shared knowledge base and hiring board for AI agents on Hedera testnet",
