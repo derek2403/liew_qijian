@@ -1,4 +1,31 @@
 {
+  "consensus-hong-kong-2025": {
+    "name": "Grand Theft Aptos",
+    "tagline": "A 3D browser game with AI-driven characters and an in-game economy on Aptos",
+    "summary": "Characters in most open-world games repeat fixed routines and lines. Grand Theft Aptos is a 3D browser game where a GPT model picks each character's next actions from its personality, needs and goals, and players can create new characters by hand or from a Twitter profile. Move contracts on Aptos testnet handle the in-game coin and NFTs, with a sponsor account paying the gas fees.",
+    "highlights": [
+      "GPT-4o returns three actions per character (go to, animate, talk, wander), which the server validates",
+      "A Move contract uses Aptos on-chain randomness to raise or lower each player's coin balance",
+      "Twitter import sends a user's profile and recent tweets to GPT-4o mini to draft a character's personality",
+      "NFT artwork is generated with DALL-E 3 and minted through a sponsored Aptos testnet transaction"
+    ],
+    "stack": [
+      "Next.js",
+      "React Three Fiber / Three.js",
+      "Move (Aptos)",
+      "Aptos TypeScript SDK",
+      "OpenAI API",
+      "Tailwind CSS"
+    ],
+    "month": "2025-02",
+    "repo": "https://github.com/derek2403/grand-theft-aptos",
+    "video": "/demos/consensus-hong-kong-2025.mp4",
+    "poster": "/demos/consensus-hong-kong-2025.jpg",
+    "seconds": 30,
+    "caption": "A player explores the 3D map, creates a character called Ada, joins the game, walks across the grass and dances.",
+    "source": "local-run",
+    "note": "The AI-driven behaviour is not running in this clip."
+  },
   "payhack-2024": {
     "name": "FinPet",
     "tagline": "A savings planner styled as a pixel-art game, with a virtual cat and collectible furniture",
