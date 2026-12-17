@@ -1,15 +1,7 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {
+module.exports = {
   reactStrictMode: true,
-  images: {
-    domains: [
-      'static.vecteezy.com',
-      'upload.wikimedia.org',
-      'i.pinimg.com',
-      'cdn.worldvectorlogo.com',
-      'freelogopng.com'
-    ],
-  },
-}
-
-module.exports = nextConfig
+  devIndicators: false,
+  agentRules: false,
+  experimental: { agentUpgrade: false },
+};
