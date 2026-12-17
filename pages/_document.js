@@ -6,7 +6,8 @@ const BEFORE_PAINT = `(function () {
   try {
     var p = localStorage.getItem('pattern');
     if (p) root.dataset.pattern = p;
-    if (location.pathname !== '/' || sessionStorage.getItem('started') || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (location.pathname === '/' && /^#(wins|about|contact)$/.test(location.hash)) root.dataset.tab = location.hash.slice(1);
+    if (matchMedia('(max-width: 899px), (max-height: 499px) and (pointer: coarse)').matches || location.pathname !== '/' || sessionStorage.getItem('started') || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     sessionStorage.setItem('started', '1');
   } catch (e) { return; }
   root.classList.add('is-starting');
