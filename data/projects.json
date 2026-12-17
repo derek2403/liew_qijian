@@ -27,6 +27,35 @@
     "source": "local-run",
     "note": "Uses sample spending figures and a local database."
   },
+  "ethglobal-bangkok-2024": {
+    "name": "eThAi",
+    "tagline": "A prototype where people train AI models on shares of a dataset and get paid in crypto",
+    "summary": "eThAi explores shared AI training, where contributors each train a model on part of a dataset instead of one company doing all the work. A contract using Pyth Entropy returns a random row order, the app uses it to split the dataset, and a small decision tree trains on each split in the browser. Model metrics are then written to a contract, contributors can be paid from a platform wallet, and a separate DAO contract handles training tokens and proposal votes.",
+    "highlights": [
+      "Solidity contract shuffles row numbers with Fisher-Yates and Pyth Entropy; the app uses them to split data",
+      "Decision tree written from scratch in JavaScript, splitting on information gain, trained in the browser",
+      "DAO contract mints 100 TRAIN tokens per recorded training and runs three-day proposal votes",
+      "Uses Coinbase OnchainKit checkout, Push Protocol group chat and a Nillion storage API"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "Solidity",
+      "ethers.js",
+      "Coinbase OnchainKit",
+      "Pyth Entropy",
+      "Push Protocol"
+    ],
+    "month": "2024-11",
+    "repo": "https://github.com/derek2403/eThAi",
+    "showcase": "https://ethglobal.com/showcase/ethai-5h2md",
+    "video": "/demos/ethglobal-bangkok-2024.mp4",
+    "poster": "/demos/ethglobal-bangkok-2024.jpg",
+    "seconds": 23,
+    "caption": "A user opens the closed-source model page, picks a model type, and trains a decision tree on one of three weather dataset splits.",
+    "source": "local-run",
+    "note": "Trains on a 30-row sample, so the scores are only illustrative."
+  },
   "ethkl-2024": {
     "name": "JustETH",
     "tagline": "Food ordering and review app that stores World ID-gated reviews on Scroll Sepolia",
