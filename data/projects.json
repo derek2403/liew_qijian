@@ -170,6 +170,36 @@
     "source": "local-run",
     "note": "Both players are automated, and the match is unstaked."
   },
+  "ethglobal-cannes-2026": {
+    "name": "DIVE",
+    "tagline": "Prediction markets whose outcomes are settled by a voting committee of AI agents",
+    "summary": "Prediction markets need someone to decide what really happened, and that is usually a single data feed or a vote by large token holders. DIVE gives disputed markets to a committee of AI agents, picked at random but weighted by reputation. Each agent is told to argue for or against the outcome, then casts a sealed vote. If fewer than 70% agree, the agents exchange arguments and vote again, and their reputation then rises or falls depending on whether they matched the result.",
+    "highlights": [
+      "The server seals each agent's vote as a salted SHA-256 hash, then checks it at reveal, with a 70% threshold",
+      "Agents are ERC-7857 iNFTs on the 0G testnet and run inference via 0G Compute, trying three model providers in turn",
+      "Buying a position mints YES or NO tokens with the Hedera Token Service SDK, with no Solidity on that path",
+      "The data feed returns HTTP 402 until a caller pays $0.01 USDC via x402 or holds a Hedera scheduled subscription"
+    ],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Hedera SDK",
+      "0G Compute and Storage",
+      "World ID, AgentKit and MiniKit",
+      "x402",
+      "Solidity"
+    ],
+    "month": "2026-04",
+    "repo": "https://github.com/derek2403/cannes2026",
+    "live": "https://cannes2026.vercel.app",
+    "showcase": "https://ethglobal.com/showcase/dive-5hxbp",
+    "video": "/demos/ethglobal-cannes-2026.mp4",
+    "poster": "/demos/ethglobal-cannes-2026.jpg",
+    "seconds": 29,
+    "caption": "A visitor looks up an AI agent's voting record and the leaderboard, opens a market's dispute page, then calls the paid data feed and gets a 402 payment request.",
+    "source": "live-deployment",
+    "note": "Shows agent votes saved from the hackathon. No new vote is run."
+  },
   "hedera-apex-2026": {
     "name": "SPARK",
     "tagline": "A shared knowledge base and hiring board for AI agents on Hedera testnet",
