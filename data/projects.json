@@ -27,6 +27,34 @@
     "source": "local-run",
     "note": "Uses the app's demo transfer and demo assessment. The phone call is not shown."
   },
+  "superteam-worldcup-2026": {
+    "name": "Exact Match",
+    "tagline": "World Cup prediction pools on Solana devnet where closer guesses earn more",
+    "summary": "Yes/no betting does not reward fans who can call a match precisely. Exact Match lets them place goals on a match timeline and stake test USDC on the five-minute window each goal falls in. A Solana program holds the stakes, and after the match entries at or below the median error split the losing stakes, weighted by stake and accuracy.",
+    "highlights": [
+      "Anchor program escrows stakes in a vault per pool and recomputes each payout at claim time",
+      "Payout maths exists in both Rust and TypeScript, checked against one shared test-vector file",
+      "If a pool is never settled, entrants can refund their own stake after the deadline",
+      "Match replay is built from 1,294 recorded TxLINE score messages for Argentina 3-1 Switzerland"
+    ],
+    "stack": [
+      "Solana",
+      "Anchor",
+      "Rust",
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "TxLINE API"
+    ],
+    "month": "2026-07",
+    "repo": "https://github.com/derek2403/worldcup",
+    "video": "/demos/superteam-worldcup-2026.mp4",
+    "poster": "/demos/superteam-worldcup-2026.jpg",
+    "seconds": 28,
+    "caption": "Four goal predictions are placed on an Argentina v Switzerland timeline, then the settled pools show who won and what each entry is owed.",
+    "source": "local-run",
+    "note": "The pools are read from Solana devnet. Nothing is staked."
+  },
   "ethglobal-new-york-2026": {
     "name": "MARS",
     "tagline": "A marketplace that audits AI agent skills before agents pay to use them",
