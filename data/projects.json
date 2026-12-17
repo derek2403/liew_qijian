@@ -1,4 +1,33 @@
 {
+  "ethkl-2024": {
+    "name": "JustETH",
+    "tagline": "Food ordering and review app that stores World ID-gated reviews on Scroll Sepolia",
+    "summary": "Online food reviews are easy to fake, so JustETH asks for a World ID check before a review can be submitted. A customer pays for a dish in ETH, writes a review, gets a confidence score from an ORA AI oracle contract on Optimism Sepolia, then signs a transaction that records the rating, text and score on Scroll Sepolia. Restaurant listings come from an Internet Computer canister, and the reviews page reads the contract's events through a subgraph on The Graph.",
+    "highlights": [
+      "A Solidity contract on Scroll Sepolia logs each review's rating, comment and 0 to 100 confidence score",
+      "Review text goes to an ORA AI oracle contract on Optimism Sepolia; the score returns as a contract event",
+      "A Motoko canister on the Internet Computer holds each restaurant's name, image and rating",
+      "A subgraph indexes ReviewSubmitted events, and the reviews page queries them with Apollo Client"
+    ],
+    "stack": [
+      "Next.js",
+      "Solidity",
+      "Motoko (Internet Computer)",
+      "World ID (IDKit)",
+      "ORA AI oracle",
+      "The Graph",
+      "thirdweb"
+    ],
+    "month": "2024-10",
+    "repo": "https://github.com/derek2403/AI-Food-Rating-App",
+    "showcase": "https://devfolio.co/projects/justeth-4eeb",
+    "video": "/demos/ethkl-2024.mp4",
+    "poster": "/demos/ethkl-2024.jpg",
+    "seconds": 41,
+    "caption": "A user sets food preferences, pays for egg fried rice on a testnet, writes a review that gets a 50% AI confidence score, verifies with the World ID simulator and sees the review listed.",
+    "source": "existing-footage",
+    "note": "Uses testnet ETH and the World ID simulator."
+  },
   "ethglobal-singapore-2024": {
     "name": "Nearer",
     "tagline": "Chat interface for managing several EVM wallets from one NEAR account",
