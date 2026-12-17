@@ -1,4 +1,32 @@
 {
+  "codex-hackathon-2026": {
+    "name": "Scam Guard",
+    "tagline": "A bank-transfer prototype that pauses risky payments for a trusted contact to review",
+    "summary": "People under pressure from scammers often send money before anyone can stop them. Scam Guard is a prototype built around a fictional bank: it checks each transfer against limits, account history, a reported-account list and a few questions, then explains why it paused the payment. A flagged transfer is frozen until a trusted contact reviews that exact request, and high-risk ones cannot be released with one approval.",
+    "highlights": [
+      "Rule-based risk policy scores limits, new recipients, unusual amounts, reported accounts and context answers",
+      "Approving a high-risk request sends it to bank review instead of releasing the money",
+      "Trusted-contact codes are salted, hashed with scrypt and cleared after one decision",
+      "Optional ElevenLabs outbound call through Twilio gets only a masked account number"
+    ],
+    "stack": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "ElevenLabs Conversational AI",
+      "Twilio",
+      "Databricks SQL"
+    ],
+    "month": "2026-07",
+    "repo": "https://github.com/Avoisavo/codex2026",
+    "video": "/demos/codex-hackathon-2026.mp4",
+    "poster": "/demos/codex-hackathon-2026.jpg",
+    "seconds": 40,
+    "caption": "A RM10,000 demo transfer is paused with its warning signs explained, then a trusted contact reports it and no money is sent.",
+    "source": "local-run",
+    "note": "Uses the app's demo transfer and demo assessment. The phone call is not shown."
+  },
   "ethglobal-new-york-2026": {
     "name": "MARS",
     "tagline": "A marketplace that audits AI agent skills before agents pay to use them",
