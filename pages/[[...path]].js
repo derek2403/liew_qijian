@@ -28,7 +28,7 @@ export default function Page() {
         <meta property="og:title" content={title} />
         <meta property="og:description" content={description} />
         <meta property="og:url" content={url} />
-        <meta property="og:image" content={SITE_URL + (p?.poster || '/og.png')} />
+        <meta property="og:image" content={SITE_URL + (win?.poster || '/og.png')} />
         <meta name="twitter:card" content="summary_large_image" />
       </Head>
       <Desktop slug={slug} />

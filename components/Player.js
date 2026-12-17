@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import Image from 'next/image';
 import { when } from './WinsBrowser';
 
 const clock = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
@@ -63,9 +64,13 @@ export default function Player({ win, position, total, onStep }) {
 
   return (
     <>
-      <div className={`player${p?.video ? '' : ' no-movie'}`} ref={scroller}>
+      <div className="player" ref={scroller}>
         <div className="col-main">
-          {p?.video && <Movie key={win.slug} project={p} />}
+          {p ? (
+            <Movie key={win.slug} project={p} />
+          ) : (
+            <Image className="notice" src={win.poster} alt={win.team.alt} width={1080} height={1080} sizes="(max-width: 899px) 100vw, 600px" />
+          )}
           {p?.highlights?.length > 0 && (
             <div className="built">
               <h3>How it’s built</h3>

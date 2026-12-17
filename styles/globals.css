@@ -52,7 +52,7 @@ button, input, select { font: inherit; color: inherit; }
 button { padding: 0; border: 0; background: none; cursor: default; }
 a { color: var(--link); text-underline-offset: 2px; }
 img { image-rendering: pixelated; }
-.icons img { image-rendering: auto; }
+.icons img, .notice { image-rendering: auto; }
 :focus-visible { outline: 2px solid var(--select); outline-offset: 1px; }
 .win:focus { outline: none; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -254,11 +254,13 @@ img { image-rendering: pixelated; }
 .player .facts { order: 1; }
 .player .built { order: 2; padding-bottom: 20px; }
 .movie { flex: none; }
+.notice { flex: none; display: block; width: 100%; height: auto; border-bottom: 1px solid #333; }
 @container (min-width: 820px) {
-  .player:not(.no-movie) { flex-direction: row; align-items: flex-start; }
-  .player:not(.no-movie) .col-main { display: block; flex: 1; min-width: 0; padding-bottom: 20px; }
-  .player:not(.no-movie) .col-side { display: block; flex: 0 0 336px; padding-bottom: 20px; }
-  .player:not(.no-movie) .movie { border-right: 1px solid #333; }
+  .player { flex-direction: row; align-items: flex-start; }
+  .player .col-main { display: block; flex: 1; min-width: 0; padding-bottom: 20px; }
+  .player .col-side { display: block; flex: 0 0 336px; padding-bottom: 20px; }
+  .player .movie { border-right: 1px solid #333; }
+  .player .notice { width: min(600px, 100% - 40px); margin: 20px auto 0; border: 1px solid #333; }
 }
 .movie { background: #000; border-bottom: 1px solid #333; }
 .movie video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: contain; background: #000; }

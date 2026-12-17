@@ -56,13 +56,18 @@ const entries = [
 const teams = {
   'devquest-2025': {
     name: 'HokkienMeeIsRed',
-    summary: 'Reached the top 10 as team HokkienMeeIsRed from TAR UMT.',
+    summary:
+      'Reached the top 10 as team HokkienMeeIsRed from TAR UMT. DevQuest is the international hackathon of SLIIT CodeFest in Sri Lanka, and the 2025 edition drew nearly 300 teams from 14 countries.',
+    poster: '/demos/devquest-2025.jpg',
+    alt: 'DevQuest 2025 announcement of the top 10 teams, with HokkienMeeIsRed from TAR UMT among them',
     post: 'https://www.facebook.com/photo/?fbid=1292660682664400&set=a.608133564450452',
   },
   'um-dsdr-2024': {
     name: 'InsideInnovators',
     summary:
       'One of ten consolation prize winners, as team InsideInnovators, at the Data Science Digital Race. The three-day contest, run by the Universiti Malaya Data Analytics Club, covered mathematics, programming, machine learning and data analysis.',
+    poster: '/demos/um-dsdr-2024.jpg',
+    alt: 'DSDR 2024 announcement of the consolation prize winners, with InsideInnovators among them',
     post: 'https://www.linkedin.com/posts/datasciencedigitalrace-dsdr2024-um-ugcPost-7238510316190363648-EFLb/',
   },
 };
@@ -70,7 +75,8 @@ const teams = {
 export const wins = entries.map(([slug, event, year, rank, awards, key = slug, ownMonth], order) => {
   const project = (key && projects[key]) || null;
   const month = ownMonth || (key === slug && project?.month ? Number(project.month.slice(5)) : null);
-  return { slug, event, year, month, rank, awards, order, project, team: teams[slug] || null };
+  const team = teams[slug] || null;
+  return { slug, event, year, month, rank, awards, order, project, team, poster: (project || team).poster };
 });
 
 export const winBySlug = Object.fromEntries(wins.map((w) => [w.slug, w]));

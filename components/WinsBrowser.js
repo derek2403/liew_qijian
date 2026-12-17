@@ -132,7 +132,7 @@ export default function WinsBrowser({ wins, years, current, view, setView, sort,
                 <li key={w.slug}>
                   <Link href={`/wins/${w.slug}`} prefetch={false} onClick={(e) => open(e, w)} aria-current={current === w.slug || undefined}>
                     <span className="thumb">
-                      {w.project?.poster ? <Image src={w.project.poster} alt="" width={320} height={200} sizes="180px" /> : <PlainDocIcon size={48} />}
+                      <Image src={w.poster} alt="" width={320} height={200} sizes="180px" />
                     </span>
                     <b>{w.project?.name || `Team ${w.team.name}`}</b>
                     <small>{w.event}</small>
