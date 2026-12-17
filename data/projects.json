@@ -1,4 +1,33 @@
 {
+  "first-movers-vietnam-2026": {
+    "name": "Phởcast",
+    "tagline": "Prediction market on Sui that prices three related yes/no questions as one joint market",
+    "summary": "Prediction markets usually give each question its own pool, so related questions split their liquidity and can show odds that contradict each other. Phởcast groups three yes/no questions and prices all eight combined outcomes together, so a trader can back one answer, a pair or an exact scenario. The pricing engine is a Rust server written for a Nautilus secure enclave, and Move contracts on Sui testnet check the enclave's signature on each bet.",
+    "highlights": [
+      "Rust LMSR market maker prices 8 joint outcomes per pool inside a Nautilus enclave app",
+      "Move contract verifies the enclave's signature over each bet's shares, new odds, debit and credit",
+      "Order ticket prices a bet by adding up every joint outcome that matches the Yes/No/Any picks",
+      "Chart switches from dots to a 2x2 heatmap to a 3D cube as more questions are answered"
+    ],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "React Three Fiber",
+      "Sui Move",
+      "Rust",
+      "Nautilus",
+      "Shinami Gas Station"
+    ],
+    "month": "2026-01",
+    "repo": "https://github.com/derek2403/six-seven",
+    "live": "https://six-seven-ebon.vercel.app",
+    "video": "/demos/first-movers-vietnam-2026.mp4",
+    "poster": "/demos/first-movers-vietnam-2026.jpg",
+    "seconds": 24,
+    "caption": "A visitor opens the crypto market, moves the date slider, picks Yes, Yes and No on Bitcoin, Ethereum and Sui, turns the 3D outcome cube and sees a payout quote for $120.",
+    "source": "live-deployment",
+    "note": "The odds come from sample prices, and trading is no longer live."
+  },
   "forte-hacks-2025": {
     "name": "DhalWay",
     "tagline": "QR code payments where payer and merchant can use different tokens and chains",
