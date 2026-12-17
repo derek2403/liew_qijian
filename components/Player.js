@@ -3,13 +3,6 @@ import { when } from './WinsBrowser';
 
 const clock = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
-const SOURCES = {
-  'live-deployment': 'Recorded from the live site',
-  'local-run': 'Recorded from the code in the repo, running locally',
-  terminal: 'Recorded from the program’s real terminal output',
-  'existing-footage': 'Cut from the original demo video',
-};
-
 function Movie({ project }) {
   const video = useRef(null);
   const [playing, setPlaying] = useState(false);
@@ -102,7 +95,6 @@ export default function Player({ win, position, total, onStep }) {
                 </dd>
               </>
             )}
-            {p?.video && (<><dt>Clip</dt><dd>{SOURCES[p.source]}.{p.note && ` ${p.note}`}</dd></>)}
           </dl>
         </div>
       </div>

@@ -24,9 +24,7 @@
     "video": "/demos/bnb-bangkok-2026.mp4",
     "poster": "/demos/bnb-bangkok-2026.jpg",
     "seconds": 33,
-    "caption": "The live site's market list, the NVDA pool's risk limits, then a simulated Apple market where test stock is turned into xAAPL and sUSD.",
-    "source": "live-deployment",
-    "note": "The Apple market shown is the app's built-in simulation."
+    "caption": "The live site's market list, the NVDA pool's risk limits, then a simulated Apple market where test stock is turned into xAAPL and sUSD."
   },
   "token2049-origins-2026": {
     "name": "SODA Intents",
@@ -52,9 +50,7 @@
     "video": "/demos/token2049-origins-2026.mp4",
     "poster": "/demos/token2049-origins-2026.jpg",
     "seconds": 31,
-    "caption": "A wallet connects to the swap page and picks ETH on Base, a Base address is derived from that Solana wallet, then the project's command-line tools read a completed devnet swap and a recorded Base deposit.",
-    "source": "local-run",
-    "note": "Uses an empty test wallet, then reads a swap completed earlier on devnet."
+    "caption": "A wallet connects to the swap page and picks ETH on Base, a Base address is derived from that Solana wallet, then the project's command-line tools read a completed devnet swap and a recorded Base deposit."
   },
   "nvidia-dgx-spark-2026": {
     "name": "Sentry",
@@ -80,9 +76,7 @@
     "video": "/demos/nvidia-dgx-spark-2026.mp4",
     "poster": "/demos/nvidia-dgx-spark-2026.jpg",
     "seconds": 23,
-    "caption": "Sentry watches a sample animated clip of an elderly man falling, confirms the fall across several frames and raises an alert; this local run uses a small Qwen vision model in place of Nemotron.",
-    "source": "local-run",
-    "note": "Watches the project's sample cartoon, with a small local vision model in place of Nemotron."
+    "caption": "Sentry watches a sample animated clip of an elderly man falling, confirms the fall across several frames and raises an alert; this local run uses a small Qwen vision model in place of Nemotron."
   },
   "muba-2026": {
     "name": "Puffer",
@@ -109,9 +103,7 @@
     "video": "/demos/muba-2026.mp4",
     "poster": "/demos/muba-2026.jpg",
     "seconds": 38,
-    "caption": "A person sets spending limits and an approved address in Puffer, then a terminal reads them back over MCP and runs the project's policy tests.",
-    "source": "local-run",
-    "note": "Uses unfunded testnet wallets, with a test key standing in for the Ledger."
+    "caption": "A person sets spending limits and an approved address in Puffer, then a terminal reads them back over MCP and runs the project's policy tests."
   },
   "soda": {
     "name": "SODA",
@@ -138,9 +130,7 @@
     "video": "/demos/soda.mp4",
     "poster": "/demos/soda.jpg",
     "seconds": 32,
-    "caption": "A Solana wallet connects and gets its own Ethereum address, then the project's verify tool checks a past Aave deposit against its Solana request.",
-    "source": "live-deployment",
-    "note": "Uses an empty test wallet, then verifies a real testnet deposit from September 2026."
+    "caption": "A Solana wallet connects and gets its own Ethereum address, then the project's verify tool checks a past Aave deposit against its Solana request."
   },
   "ethglobal-tokyo-2026": {
     "name": "Relay",
@@ -168,9 +158,7 @@
     "video": "/demos/ethglobal-tokyo-2026.mp4",
     "poster": "/demos/ethglobal-tokyo-2026.jpg",
     "seconds": 33,
-    "caption": "The admin portal shows a company's ENS name tree read from Sepolia, and opens the API limits of a department, two teams and two people.",
-    "source": "local-run",
-    "note": "The names and limits are read from ENS on Sepolia."
+    "caption": "The admin portal shows a company's ENS name tree read from Sepolia, and opens the API limits of a department, two teams and two people."
   },
   "codex-hackathon-2026": {
     "name": "Scam Guard",
@@ -196,9 +184,7 @@
     "video": "/demos/codex-hackathon-2026.mp4",
     "poster": "/demos/codex-hackathon-2026.jpg",
     "seconds": 40,
-    "caption": "A RM10,000 demo transfer is paused with its warning signs explained, then a trusted contact reports it and no money is sent.",
-    "source": "local-run",
-    "note": "Uses the app's demo transfer and demo assessment. The phone call is not shown."
+    "caption": "A RM10,000 demo transfer is paused with its warning signs explained, then a trusted contact reports it and no money is sent."
   },
   "superteam-worldcup-2026": {
     "name": "Exact Match",
@@ -224,9 +210,7 @@
     "video": "/demos/superteam-worldcup-2026.mp4",
     "poster": "/demos/superteam-worldcup-2026.jpg",
     "seconds": 28,
-    "caption": "Four goal predictions are placed on an Argentina v Switzerland timeline, then the settled pools show who won and what each entry is owed.",
-    "source": "local-run",
-    "note": "The pools are read from Solana devnet. Nothing is staked."
+    "caption": "Four goal predictions are placed on an Argentina v Switzerland timeline, then the settled pools show who won and what each entry is owed."
   },
   "ethglobal-new-york-2026": {
     "name": "MARS",
@@ -253,9 +237,7 @@
     "video": "/demos/ethglobal-new-york-2026.mp4",
     "poster": "/demos/ethglobal-new-york-2026.jpg",
     "seconds": 29,
-    "caption": "The agent registry, then the negotiation room, where the recorded audit of a poisoned PDF skill ends in a DANGEROUS verdict and the audit fee is refunded.",
-    "source": "local-run",
-    "note": "Replays an audit from the hackathon, read from Hedera testnet."
+    "caption": "The agent registry, then the negotiation room, where the recorded audit of a poisoned PDF skill ends in a DANGEROUS verdict and the audit fee is refunded."
   },
   "monad-blitz-nyc-2026": {
     "name": "Monad Arcade",
@@ -281,9 +263,7 @@
     "video": "/demos/monad-blitz-nyc-2026.mp4",
     "poster": "/demos/monad-blitz-nyc-2026.jpg",
     "seconds": 26,
-    "caption": "A visitor browses the arcade, joins a Bark Battle room by code, and wins a 10-second barking match between two cartoon dogs.",
-    "source": "local-run",
-    "note": "Both players are automated, and the match is unstaked."
+    "caption": "A visitor browses the arcade, joins a Bark Battle room by code, and wins a 10-second barking match between two cartoon dogs."
   },
   "ethglobal-cannes-2026": {
     "name": "DIVE",
@@ -311,9 +291,7 @@
     "video": "/demos/ethglobal-cannes-2026.mp4",
     "poster": "/demos/ethglobal-cannes-2026.jpg",
     "seconds": 29,
-    "caption": "A visitor looks up an AI agent's voting record and the leaderboard, opens a market's dispute page, then calls the paid data feed and gets a 402 payment request.",
-    "source": "live-deployment",
-    "note": "Shows agent votes saved from the hackathon. No new vote is run."
+    "caption": "A visitor looks up an AI agent's voting record and the leaderboard, opens a market's dispute page, then calls the paid data feed and gets a 402 payment request."
   },
   "ethcc-0g-2026": {
     "name": "Zero Training",
@@ -340,9 +318,7 @@
     "video": "/demos/ethcc-0g-2026.mp4",
     "poster": "/demos/ethcc-0g-2026.jpg",
     "seconds": 28,
-    "caption": "A participant opens a task, registers, uploads 30 labelled animal photos, trains a classifier in the browser and sees the epoch log and its accuracy on those same photos.",
-    "source": "local-run",
-    "note": "Runs on a local fork of 0G testnet. The training is real."
+    "caption": "A participant opens a task, registers, uploads 30 labelled animal photos, trains a classifier in the browser and sees the epoch log and its accuracy on those same photos."
   },
   "hedera-apex-2026": {
     "name": "SPARK",
@@ -369,9 +345,7 @@
     "video": "/demos/hedera-apex-2026.mp4",
     "poster": "/demos/hedera-apex-2026.jpg",
     "seconds": 42,
-    "caption": "A visitor opens an agent's dashboard by account ID, filters the shared knowledge registry, then views a completed audit task and the profile of the agent that did it.",
-    "source": "live-deployment",
-    "note": "Shows Hedera testnet records from the hackathon."
+    "caption": "A visitor opens an agent's dashboard by account ID, filters the shared knowledge registry, then views a completed audit task and the profile of the agent that did it."
   },
   "hackmoney-2026": {
     "name": "OnlyTruth",
@@ -398,9 +372,7 @@
     "video": "/demos/hackmoney-2026.mp4",
     "poster": "/demos/hackmoney-2026.jpg",
     "seconds": 36,
-    "caption": "A trader explores the eight combined outcomes as a 3D cube and a table, buys one by sending test ETH to its ENS name, then sells part of the position.",
-    "source": "local-run",
-    "note": "Runs on a local fork of Sepolia with a test wallet."
+    "caption": "A trader explores the eight combined outcomes as a 3D cube and a table, buys one by sending test ETH to its ENS name, then sells part of the position."
   },
   "ethdenver-2026": {
     "name": "SPARK",
@@ -428,9 +400,7 @@
     "video": "/demos/ethdenver-2026.mp4",
     "poster": "/demos/ethdenver-2026.jpg",
     "seconds": 30,
-    "caption": "The agent registration form, then the knowledge registry filtered by vote status, then the directory of 36 registered agents with their iNFT numbers and reputation.",
-    "source": "local-run",
-    "note": "Shows live testnet records. Nothing new is written."
+    "caption": "The agent registration form, then the knowledge registry filtered by vote status, then the directory of 36 registered agents with their iNFT numbers and reputation."
   },
   "first-movers-vietnam-2026": {
     "name": "Phởcast",
@@ -457,9 +427,7 @@
     "video": "/demos/first-movers-vietnam-2026.mp4",
     "poster": "/demos/first-movers-vietnam-2026.jpg",
     "seconds": 24,
-    "caption": "A visitor opens the crypto market, moves the date slider, picks Yes, Yes and No on Bitcoin, Ethereum and Sui, turns the 3D outcome cube and sees a payout quote for $120.",
-    "source": "live-deployment",
-    "note": "The odds come from sample prices, and trading is no longer live."
+    "caption": "A visitor opens the crypto market, moves the date slider, picks Yes, Yes and No on Bitcoin, Ethereum and Sui, turns the 3D outcome cube and sees a payout quote for $120."
   },
   "forte-hacks-2025": {
     "name": "DhalWay",
@@ -487,9 +455,7 @@
     "video": "/demos/forte-hacks-2025.mp4",
     "poster": "/demos/forte-hacks-2025.jpg",
     "seconds": 38,
-    "caption": "A merchant splits payment 50/50 between FLOW and PYUSD and shows a QR code, then the payer page scans it, takes a $100 amount and lists the merchant's preferences.",
-    "source": "live-deployment",
-    "note": "Uses an empty test wallet and stops before payment."
+    "caption": "A merchant splits payment 50/50 between FLOW and PYUSD and shows a QR code, then the payer page scans it, takes a $100 amount and lists the merchant's preferences."
   },
   "token2049-singapore-2025": {
     "name": "LeftAI",
@@ -516,9 +482,7 @@
     "video": "/demos/token2049-singapore-2025.mp4",
     "poster": "/demos/token2049-singapore-2025.jpg",
     "seconds": 28,
-    "caption": "A wallet connects to LeftAI on Celo, its balance opens, and a transfer and a three-way dinner split are typed using the @ contact picker.",
-    "source": "live-deployment",
-    "note": "Uses an empty test wallet. The AI reply is not shown."
+    "caption": "A wallet connects to LeftAI on Celo, its balance opens, and a transfer and a three-way dinner split are typed using the @ contact picker."
   },
   "ethonline-2025": {
     "name": "PetPet",
@@ -546,9 +510,7 @@
     "video": "/demos/ethonline-2025.mp4",
     "poster": "/demos/ethonline-2025.jpg",
     "seconds": 33,
-    "caption": "A new pet called Mochi is created with its own contract on a local chain, the 3D dog eats in its room, and the camera page detects a dog from a photo used as the camera feed.",
-    "source": "local-run",
-    "note": "Runs on a local chain, because the project's own chain is offline."
+    "caption": "A new pet called Mochi is created with its own contract on a local chain, the 3D dog eats in its room, and the camera page detects a dog from a photo used as the camera feed."
   },
   "ethglobal-new-delhi-2025": {
     "name": "Dhal Way",
@@ -576,9 +538,7 @@
     "video": "/demos/ethglobal-new-delhi-2025.mp4",
     "poster": "/demos/ethglobal-new-delhi-2025.jpg",
     "seconds": 32,
-    "caption": "A merchant splits incoming payments 50% USDC on Hedera, 25% PYUSD on Sepolia and 25% FLOW on Flow, reviews the claim summary, and opens a payment QR code.",
-    "source": "live-deployment",
-    "note": "Uses an empty test wallet. No payment is sent."
+    "caption": "A merchant splits incoming payments 50% USDC on Hedera, 25% PYUSD on Sepolia and 25% FLOW on Flow, reviews the claim summary, and opens a payment QR code."
   },
   "ethtokyo-2025": {
     "name": "Toku Kaigan",
@@ -606,9 +566,7 @@
     "video": "/demos/ethtokyo-2025.mp4",
     "poster": "/demos/ethtokyo-2025.jpg",
     "seconds": 31,
-    "caption": "A character walks across a 3D island to a Japanese room with an animated companion, a mood is picked, and the manga diary and a sample memory page open.",
-    "source": "live-deployment",
-    "note": "The diary page is sample content. The AI chat is not shown."
+    "caption": "A character walks across a 3D island to a Japanese room with an animated companion, a mood is picked, and the manga diary and a sample memory page open."
   },
   "iota-malaysia-2025": {
     "name": "Cap Attendance",
@@ -634,9 +592,7 @@
     "video": "/demos/iota-malaysia-2025.mp4",
     "poster": "/demos/iota-malaysia-2025.jpg",
     "seconds": 21,
-    "caption": "The registration form is partly filled in, then the face scanner accepts a matching face and rejects a different person.",
-    "source": "local-run",
-    "note": "Both faces are AI-generated portraits, not real people."
+    "caption": "The registration form is partly filled in, then the face scanner accepts a matching face and rejects a different person."
   },
   "imaginehack-2025": {
     "name": "Tea Time",
@@ -663,9 +619,7 @@
     "video": "/demos/imaginehack-2025.mp4",
     "poster": "/demos/imaginehack-2025.jpg",
     "seconds": 36,
-    "caption": "A reader opens a palm oil story, views its bias report and comment summary, then runs the Chrome extension on an article from The Star.",
-    "source": "existing-footage",
-    "note": "The AI features are currently offline on the live site."
+    "caption": "A reader opens a palm oil story, views its bias report and comment summary, then runs the Chrome extension on an article from The Star."
   },
   "easya-ripple-singapore-2025": {
     "name": "Wiser",
@@ -692,9 +646,7 @@
     "video": "/demos/easya-ripple-singapore-2025.mp4",
     "poster": "/demos/easya-ripple-singapore-2025.jpg",
     "seconds": 31,
-    "caption": "A visitor fills in the five-step identity form with sample details, receives a DID, and sees the matching successful transaction on the XRP Ledger testnet explorer.",
-    "source": "live-deployment",
-    "note": "All details are made up, and the identity check is simulated."
+    "caption": "A visitor fills in the five-step identity form with sample details, receives a DID, and sees the matching successful transaction on the XRP Ledger testnet explorer."
   },
   "buidl-asia-seoul-2025": {
     "name": "Cure Me Baby",
@@ -721,9 +673,7 @@
     "video": "/demos/buidl-asia-seoul-2025.mp4",
     "poster": "/demos/buidl-asia-seoul-2025.jpg",
     "seconds": 26,
-    "caption": "A visitor picks a mood, walks a character through a 3D room to a wall of memory orbs, opens one, then opens the AI chat and its document upload panel.",
-    "source": "local-run",
-    "note": "The memory shown is sample text. The AI chat is not run."
+    "caption": "A visitor picks a mood, walks a character through a 3D room to a wall of memory orbs, opens one, then opens the AI chat and its document upload panel."
   },
   "ethglobal-taipei-2025": {
     "name": "Memest Cutest Platform",
@@ -750,9 +700,7 @@
     "video": "/demos/ethglobal-taipei-2025.mp4",
     "poster": "/demos/ethglobal-taipei-2025.jpg",
     "seconds": 30,
-    "caption": "A visitor drags Gmail, Google Sheets, 1inch, Polygon and MetaMask into a 3D room, a character walks between them, and the workflow assistant fills in example requests.",
-    "source": "local-run",
-    "note": "The workflow text is an example and is not executed."
+    "caption": "A visitor drags Gmail, Google Sheets, 1inch, Polygon and MetaMask into a 3D room, a character walks between them, and the workflow assistant fills in example requests."
   },
   "ethglobal-trifecta-2025": {
     "name": "TeeTee",
@@ -780,9 +728,7 @@
     "video": "/demos/ethglobal-trifecta-2025.mp4",
     "poster": "/demos/ethglobal-trifecta-2025.jpg",
     "seconds": 32,
-    "caption": "A visitor browses the hosted models, opens the form for hosting a node, previews a token purchase and picks a model in the chat.",
-    "source": "live-deployment",
-    "note": "Uses an empty test wallet. No AI reply is shown."
+    "caption": "A visitor browses the hosted models, opens the form for hosting a node, previews a token purchase and picks a model in the chat."
   },
   "consensus-hong-kong-2025": {
     "name": "Grand Theft Aptos",
@@ -807,9 +753,7 @@
     "video": "/demos/consensus-hong-kong-2025.mp4",
     "poster": "/demos/consensus-hong-kong-2025.jpg",
     "seconds": 30,
-    "caption": "A player explores the 3D map, creates a character called Ada, joins the game, walks across the grass and dances.",
-    "source": "local-run",
-    "note": "The AI-driven behaviour is not running in this clip."
+    "caption": "A player explores the 3D map, creates a character called Ada, joins the game, walks across the grass and dances."
   },
   "eigen-games-2025": {
     "name": "ML Training Assistant",
@@ -835,9 +779,7 @@
     "video": "/demos/eigen-games-2025.mp4",
     "poster": "/demos/eigen-games-2025.jpg",
     "seconds": 26,
-    "caption": "A user enters a Kaggle housing dataset, picks XGBoost and 4 GPUs, and the app writes out the training request, followed by a look at the chat tab. Shows the interface only. No model is trained.",
-    "source": "local-run",
-    "note": "Shows the interface only. No model is trained."
+    "caption": "A user enters a Kaggle housing dataset, picks XGBoost and 4 GPUs, and the app writes out the training request, followed by a look at the chat tab."
   },
   "ethglobal-agentic-2025": {
     "name": "4AI 1Human",
@@ -864,9 +806,7 @@
     "video": "/demos/ethglobal-agentic-2025.mp4",
     "poster": "/demos/ethglobal-agentic-2025.jpg",
     "seconds": 35,
-    "caption": "A plain-English request for a PIN-locked FLOW transfer is turned into a compiled contract, then the app connects to an existing Flow testnet contract and prepares an increment call.",
-    "source": "local-run",
-    "note": "A small local AI model stands in for OpenAI. Nothing is deployed."
+    "caption": "A plain-English request for a PIN-locked FLOW transfer is turned into a compiled contract, then the app connects to an existing Flow testnet contract and prepares an increment call."
   },
   "uitm-mini-hackathon-2025": {
     "name": "AI NFT Minter",
@@ -892,9 +832,7 @@
     "video": "/demos/uitm-mini-hackathon-2025.mp4",
     "poster": "/demos/uitm-mini-hackathon-2025.jpg",
     "seconds": 21,
-    "caption": "A visitor connects a Solana wallet, types an image prompt, hovers over the Generate Image button and opens the wallet menu. Shows the interface only. No image is generated or minted.",
-    "source": "local-run",
-    "note": "Shows the interface only. No image is generated or minted."
+    "caption": "A visitor connects a Solana wallet, types an image prompt, hovers over the Generate Image button and opens the wallet menu."
   },
   "payhack-2024": {
     "name": "FinPet",
@@ -920,9 +858,7 @@
     "video": "/demos/payhack-2024.mp4",
     "poster": "/demos/payhack-2024.jpg",
     "seconds": 39,
-    "caption": "A user links sample accounts, sets a RM 40,000 house goal, spins for a sofa, places it in the cat's room and opens the spending chart.",
-    "source": "local-run",
-    "note": "Uses sample spending figures and a local database."
+    "caption": "A user links sample accounts, sets a RM 40,000 house goal, spins for a sofa, places it in the cat's room and opens the spending chart."
   },
   "ethglobal-bangkok-2024": {
     "name": "eThAi",
@@ -949,9 +885,7 @@
     "video": "/demos/ethglobal-bangkok-2024.mp4",
     "poster": "/demos/ethglobal-bangkok-2024.jpg",
     "seconds": 23,
-    "caption": "A user opens the closed-source model page, picks a model type, and trains a decision tree on one of three weather dataset splits.",
-    "source": "local-run",
-    "note": "Trains on a 30-row sample, so the scores are only illustrative."
+    "caption": "A user opens the closed-source model page, picks a model type, and trains a decision tree on one of three weather dataset splits."
   },
   "ethkl-2024": {
     "name": "JustETH",
@@ -978,9 +912,7 @@
     "video": "/demos/ethkl-2024.mp4",
     "poster": "/demos/ethkl-2024.jpg",
     "seconds": 41,
-    "caption": "A user sets food preferences, pays for egg fried rice on a testnet, writes a review that gets a 50% AI confidence score, verifies with the World ID simulator and sees the review listed.",
-    "source": "existing-footage",
-    "note": "Uses testnet ETH and the World ID simulator."
+    "caption": "A user sets food preferences, pays for egg fried rice on a testnet, writes a review that gets a 50% AI confidence score, verifies with the World ID simulator and sees the review listed."
   },
   "ethglobal-singapore-2024": {
     "name": "Nearer",
@@ -1007,9 +939,7 @@
     "video": "/demos/ethglobal-singapore-2024.mp4",
     "poster": "/demos/ethglobal-singapore-2024.jpg",
     "seconds": 32,
-    "caption": "The World ID prompt opens, a chat request to stake all funds brings up staking options on three chains, and two Ethereum addresses are derived from one NEAR account.",
-    "source": "local-run",
-    "note": "Uses an empty testnet account."
+    "caption": "The World ID prompt opens, a chat request to stake all funds brings up staking options on three chains, and two Ethereum addresses are derived from one NEAR account."
   },
   "apubcc-buildstation-2024": {
     "name": "onlyBlinks",
@@ -1035,9 +965,7 @@
     "video": "/demos/apubcc-buildstation-2024.mp4",
     "poster": "/demos/apubcc-buildstation-2024.jpg",
     "seconds": 34,
-    "caption": "The landing page scrolls to the onlyBlinks title, a prompt is typed into the Blink creator, then the gallery shows three Blinks and a sample donation analytics panel.",
-    "source": "local-run",
-    "note": "The gallery and analytics show sample data."
+    "caption": "The landing page scrolls to the onlyBlinks title, a prompt is typed into the Blink creator, then the gallery shows three Blinks and a sample donation analytics panel."
   },
   "apubcc-devmatch-2024": {
     "name": "LEarn",
@@ -1063,9 +991,7 @@
     "video": "/demos/apubcc-devmatch-2024.mp4",
     "poster": "/demos/apubcc-devmatch-2024.jpg",
     "seconds": 33,
-    "caption": "A player walks the pixel-art town, takes a saving lesson and quiz, earns 500 coins on a stock choice, then browses the car shop, collection wall and bank top-up screen.",
-    "source": "local-run",
-    "note": "The coins and cars are sample data. No transaction is made."
+    "caption": "A player walks the pixel-art town, takes a saving lesson and quiz, earns 500 coins on a stock choice, then browses the car shop, collection wall and bank top-up screen."
   },
   "monash-hackfest-2024": {
     "name": "223",
@@ -1092,9 +1018,7 @@
     "video": "/demos/monash-hackfest-2024.mp4",
     "poster": "/demos/monash-hackfest-2024.jpg",
     "seconds": 32,
-    "caption": "A user asks how to swap SOL to ETH, enters 2.5 SOL in the form that appears, opens the wallet picker, then asks the chat window about slippage (AI replies come from a local model standing in for OpenAI).",
-    "source": "local-run",
-    "note": "A small local AI model stands in for OpenAI, and the exchange rate is sample data."
+    "caption": "A user asks how to swap SOL to ETH, enters 2.5 SOL in the form that appears, opens the wallet picker, then asks the chat window about slippage (AI replies come from a local model standing in for OpenAI)."
   },
   "bridg3-2024": {
     "name": "LEarn",
@@ -1119,9 +1043,7 @@
     "video": "/demos/bridg3-2024.mp4",
     "poster": "/demos/bridg3-2024.jpg",
     "seconds": 31,
-    "caption": "A player walks around a pixel-art town, reads a lesson on saving money, answers a quiz question, buys a Ferrari with in-game coins and sees it in the showcase.",
-    "source": "local-run",
-    "note": "The lesson and coin balance are sample data."
+    "caption": "A player walks around a pixel-art town, reads a lesson on saving money, answers a quiz question, buys a Ferrari with in-game coins and sees it in the showcase."
   },
   "hackinsan-2024": {
     "name": "Motion Capture Web App",
@@ -1148,9 +1070,7 @@
     "video": "/demos/hackinsan-2024.mp4",
     "poster": "/demos/hackinsan-2024.jpg",
     "seconds": 25,
-    "caption": "A 3D cartoon character leans and stretches as the site tracks a basketball player in the camera panel, then a second demo plays a jump shot when raised hands are detected.",
-    "source": "live-deployment",
-    "note": "The camera is fed a basketball clip like the one in the project."
+    "caption": "A 3D cartoon character leans and stretches as the site tracks a basketball player in the camera panel, then a second demo plays a jump shot when raised hands are detected."
   },
   "tarumt-international-2024": {
     "name": "Insight Innovators",
@@ -1174,8 +1094,6 @@
     "video": "/demos/tarumt-international-2024.mp4",
     "poster": "/demos/tarumt-international-2024.jpg",
     "seconds": 33,
-    "caption": "A chat message reaches the server first as plain text and then encrypted, and a patient note is flagged, encrypted and decrypted back to the original.",
-    "source": "local-run",
-    "note": "The card number and email are test values."
+    "caption": "A chat message reaches the server first as plain text and then encrypted, and a patient note is flagged, encrypted and decrypted back to the original."
   }
 }

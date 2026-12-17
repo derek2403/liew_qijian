@@ -206,7 +206,6 @@ export default function Desktop({ slug }) {
                   );
                 })}
               </dl>
-              <p>The demo clips are recordings of the real projects, not mock-ups. Each one says where it was recorded.</p>
               <p>The look is borrowed from the Macs of 1999. Built with Next.js.</p>
             </div>
           </Window>
