@@ -57,6 +57,35 @@
     "source": "local-run",
     "note": "Uses unfunded testnet wallets, with a test key standing in for the Ledger."
   },
+  "soda": {
+    "name": "SODA",
+    "tagline": "Control an Ethereum or Sui address from a Solana wallet, without a bridge",
+    "summary": "Using Ethereum apps from Solana normally means a bridge, a second wallet or a custodian. SODA gives each Solana account its own address on EVM testnets and Sui testnet: the user approves one Solana transaction, an off-chain signer produces the matching signature, and a Solana program checks it before it is broadcast. The demo app uses this to send ETH, deposit into Aave V3 and borrow USDC on Base Sepolia.",
+    "highlights": [
+      "The Solana program derives each foreign address on-chain using a single secp256k1_recover syscall",
+      "finalize_signature rejects any signature that does not recover to the address the program derived",
+      "Two-node signer runs Lindell '17 two-party ECDSA, so neither node holds the full key",
+      "A verify command ties a Base Sepolia transaction to its Solana request in eight checks on public data"
+    ],
+    "stack": [
+      "Solana",
+      "Anchor",
+      "Rust",
+      "TypeScript",
+      "Next.js",
+      "Aave V3",
+      "Sui"
+    ],
+    "month": "2026-09",
+    "repo": "https://github.com/derek2403/frontier",
+    "live": "https://frontier-web-five.vercel.app",
+    "video": "/demos/soda.mp4",
+    "poster": "/demos/soda.jpg",
+    "seconds": 32,
+    "caption": "A Solana wallet connects and gets its own Ethereum address, then the project's verify tool checks a past Aave deposit against its Solana request.",
+    "source": "live-deployment",
+    "note": "Uses an empty test wallet, then verifies a real testnet deposit from September 2026."
+  },
   "codex-hackathon-2026": {
     "name": "Scam Guard",
     "tagline": "A bank-transfer prototype that pauses risky payments for a trusted contact to review",
