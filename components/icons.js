@@ -109,3 +109,15 @@ export const ComputerArt = () =>
       <path d="M5 34h4v3H5z" fill="#28c840" />
     </>
   ));
+
+export const HouseIcon = ({ size = 32 }) =>
+  svg(size, 32, 32, (
+    <>
+      <path d="M15 3h2v1h1v1h1v1h1v1h1v1h1V5h4v7h1v1h1v1h1v1h1v2h-3v12H5V17H2v-2h1v-1h1v-1h1v-1h1v-1h1v-1h1V9h1V8h1V7h1V6h1V5h1V4h1z" fill="#222" />
+      <path d="M15 5h2v1h1v1h1v1h1v1h1v1h1v1h1v1h1v1h1v1h1v1H5v-1h1v-1h1v-1h1v-1h1v-1h1V9h1V8h1V7h1V6h1zM23 6h2v5h-1v-1h-1z" fill="#c8554a" />
+      <path d="M6 17h20v11H6z" fill="#f6efe0" />
+      <path d="M13 19h6v9h-6z" fill="#8a5a2b" />
+      <path d="M17 23h1v1h-1z" fill="#f9d66b" />
+      <path d="M8 19h3v3H8zM21 19h3v3h-3z" fill="#5d8fd6" />
+    </>
+  ));
