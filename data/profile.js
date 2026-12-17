@@ -19,10 +19,9 @@ export const before = [['Guild Lead, Superteam Malaysia'], ['Intern, ALPHV Techn
 
 export const education = [
   [
-    'Bachelor of Computer Science, Data Science',
-    'Tunku Abdul Rahman University of Management and Technology (TARUMT), from 2024',
-    'Founded the TARUMT Blockchain Club',
-    'Dean’s List and President’s List, 2024',
+    'Tunku Abdul Rahman University of Management and Technology',
+    'Bachelor of Data Science, June 2023 to May 2026',
+    'Founder, TARUMT Blockchain Club',
+    'MDEC Most Outstanding Student 2025',
   ],
-  ['A-Levels: Computer Science, Physics, Mathematics', 'TARUMT, 2022–2024'],
 ];
